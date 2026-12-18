@@ -1,0 +1,48 @@
+# Akaal Technology social media playbook
+
+Read this before making or scheduling any Akaal Technology post.
+
+## Channels (Postiz connector in Claude)
+
+| Channel | Postiz integration id | Notes |
+| --- | --- | --- |
+| Facebook Page | `cmxow3n3o0001o47karhx0bf3` | settings: `post_type: post`, `made_with_ai: false` |
+| Instagram | `cmxow5b6d0003o47kfwdyyjl3` | needs an image or video; same settings as Facebook |
+| LinkedIn page | `cmxp3bvdz0001qu7yirdg5vec` | up to 3,000 characters |
+| YouTube | `cmxqajxzw0001p07d1p9nbvu2` | video only (Shorts: vertical, under 60 seconds) |
+
+Google Business and X are not connected yet.
+
+## Audience and voice
+
+- Business owners anywhere, not only in the Fraser Valley. Do not write local-only posts.
+- Plain English, friendly, honest. No hype, no invented statistics, clients or testimonials.
+- Phone number is always written `+1 833 356 0911`. Website: akaaltechnology.com.
+- Run every caption through the humanizer rules and `instagram-agent/ig-human` (`humanize.py`, `detect.py`). It must PASS. No em dashes, 3 to 4 hashtags, one clear call to action.
+
+## Content pillars (weekly mix)
+
+Cyber safety 25%, tech news explained 20%, websites and Google 20%, AI and tools 15%, our work 10%, community 10%. At least 2 Reels a week (posted to Instagram, Facebook and YouTube Shorts).
+
+Shorts and Reels: our own voiceover and graphics. Never repost clips from podcasts or interviews. Quote big-tech news as on-screen text with the source named.
+
+## Post template (`template/`)
+
+- `template.html` + `render.py` + `logo.png`. Example data: `example-posts.json`.
+- Render: `python3 template/render.py posts.json out/` (1080 x 1350 JPG).
+- Fixed layout: small logo top left, coloured topic tag top right, kicker + headline, a large picture panel with a realistic example (`email` or `notifs` mockup; add new mockup types as needed), three points with icons, a call-to-action button, navy footer with website and phone.
+- Every post needs a realistic example picture and a call-to-action button. Do not repeat the same message twice on one graphic.
+- Topic tags: `cyber`, `news`, `web`, `ai`, `work`, `community`.
+
+## Publishing flow
+
+1. Render the image and save it to `posts/YYYY-MM-DD/<name>.jpg` in this repo; commit and push to `main`.
+2. Upload to Postiz with `uploadFromUrlTool` using `https://raw.githubusercontent.com/akaaltechnology/social-assets/main/posts/YYYY-MM-DD/<name>.jpg`.
+3. Schedule with `integrationSchedulePostTool` as `draft`, with alt text on the image.
+4. The owner approves in Postiz. Never publish without the owner's approval.
+
+Posting times (Pacific): weekdays 7:30 am for posts, 6:00 pm for weekend Reels.
+
+## Log
+
+- 2026-12-18: Welcome post published on Facebook, Instagram and LinkedIn.

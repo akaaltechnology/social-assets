@@ -1,4 +1,4 @@
-import json, sys
+import json, sys, os, pathlib
 from playwright.sync_api import sync_playwright
 from PIL import Image
 posts = json.load(open(sys.argv[1]))
@@ -7,7 +7,7 @@ with sync_playwright() as p:
     for name, data in posts.items():
         pg = b.new_page(viewport={'width':1080,'height':1350})
         pg.add_init_script('window.POST=' + json.dumps(data))
-        pg.goto('file:///home/claude/post1/template.html'); pg.wait_for_timeout(300)
-        pg.screenshot(path=name + '.png'); pg.close()
-        Image.open(name + '.png').convert('RGB').save(name + '.jpg', quality=92)
+        pg.goto(pathlib.Path(__file__).with_name('template.html').resolve().as_uri()); pg.wait_for_timeout(300)
+        out=sys.argv[2] if len(sys.argv)>2 else '.'; os.makedirs(out,exist_ok=True); pg.screenshot(path=os.path.join(out,name + '.png')); pg.close()
+        Image.open(os.path.join(out,name + '.png')).convert('RGB').save(os.path.join(out,name + '.jpg'), quality=92); os.remove(os.path.join(out,name + '.png'))
     b.close()
