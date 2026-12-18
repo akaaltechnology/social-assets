@@ -29,7 +29,7 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
 ## Post template (`template/`)
 
 - `template.html` + `render.py` + `logo.png`. Example data: `example-posts.json`.
-- Render: `python3 template/render.py posts.json out/` (1080 x 1350 JPG).
+- Render: `python3 template/render.py posts.json out/` makes two files per post: `<name>.jpg` (1080 x 1350 feed post) and `<name>-story.jpg` (1080 x 1920 Story, content kept clear of the top 230 px and bottom 330 px).
 - Fixed layout: small logo top left, coloured topic tag top right, kicker + headline, a large picture panel with a realistic example (`email` or `notifs` mockup; add new mockup types as needed), three points with icons, a call-to-action button, navy footer with website and phone.
 - Every post needs a realistic example picture and a call-to-action button. Do not repeat the same message twice on one graphic.
 - Topic tags: `cyber`, `news`, `web`, `ai`, `work`, `community`.
@@ -39,6 +39,7 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
 1. Render the image and save it to `posts/YYYY-MM-DD/<name>.jpg` in this repo; commit and push to `main`.
 2. Upload to Postiz with `uploadFromUrlTool` using `https://raw.githubusercontent.com/akaaltechnology/social-assets/main/posts/YYYY-MM-DD/<name>.jpg`.
 3. Schedule with `integrationSchedulePostTool` as `draft`, with alt text on the image.
+   Every post is also shared as a Story on Instagram and Facebook (`post_type: story`, the `-story.jpg` image) at the same time. Story images carry a call-to-action button; a clickable link sticker cannot be added through Postiz, so the button is visual and the caption/profile carries the link and phone.
 4. The owner approves in Postiz. Never publish without the owner's approval.
 
 Posting times (Pacific): weekdays 7:30 am for posts, 6:00 pm for weekend Reels.

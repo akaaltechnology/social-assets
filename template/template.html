@@ -48,6 +48,22 @@ h1 span{background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);-webkit-backgr
 .n .nh{display:flex;justify-content:space-between;font-size:19px;color:#5F6368}
 .n .nb{font-size:25px;color:#202124;margin-top:5px;font-weight:bold}
 .n .ns{font-size:21px;color:#3C4043;margin-top:3px}
+
+/* story format 1080x1920: content stacked in normal flow, clear of the top ~230px and bottom ~330px where Instagram shows its own buttons */
+body.story{height:1920px}
+body.story .top{padding-top:230px}
+body.story .head{margin-top:54px}
+body.story h1{font-size:78px}
+body.story .visual,body.story .points,body.story .ctarow,body.story .foot{position:relative;left:auto;right:auto;top:auto;bottom:auto}
+body.story .visual{margin:44px 72px 0;height:560px}
+body.story .points{margin:52px 72px 0}
+body.story .ctarow{margin:60px 72px 0}
+body.story .cta{font-size:36px;padding:26px 56px}
+body.story .foot{margin:34px 0 0;height:auto;background:none;padding:0}
+body.story .foot:before{display:none}
+body.story .foot .r{color:#13294B;font-size:30px}
+body.story:after{content:'';position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(19,41,75,0),#13294B 70%)}
+body.story:before{content:'';position:absolute;left:0;right:0;top:0;height:14px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
 </style></head><body>
 <div class="glow"></div>
 <div class="top"><img class="logo" src="logo.png"><div class="tag" id="tag"></div></div>
@@ -91,6 +107,7 @@ const MOCK={
  notifs:d=>`<div class="notifs">${d.items.map(n=>`<div class="n"><div class="ni" style="background:${n.color}">${svg(n.icon,'#fff')}</div><div class="nt"><div class="nh"><span>${n.app}</span><span>${n.time}</span></div><div class="nb">${n.title}</div><div class="ns">${n.text}</div></div></div>`).join('')}</div>`
 };
 const P=window.POST, pl=PILLARS[P.pillar];
+if(window.FORMAT==='story')document.body.classList.add('story');
 document.body.style.setProperty('--c',pl.c);document.body.style.setProperty('--tint',pl.tint);
 document.getElementById('tag').innerHTML=svg(pl.icon,'#fff')+(P.tag||pl.label);
 document.getElementById('kicker').textContent=P.kicker||'';
@@ -102,6 +119,7 @@ document.getElementById('points').innerHTML=P.points.map((p,i)=>`<div class="pt"
 // place headline-dependent visual top
 const hb=document.querySelector('.head').getBoundingClientRect();
 document.body.style.setProperty('--vtop',(hb.bottom+40)+'px');
+if(window.FORMAT==='story'){const vh=document.body.classList.contains('story')?640:520;document.body.style.setProperty('--ptop',(hb.bottom+40+vh+56)+'px');}
 // position link tooltip under the button
 const btn=document.getElementById('btn');
 if(btn){const m=document.querySelector('.mail').getBoundingClientRect(),b=btn.getBoundingClientRect();const t=document.getElementById('tip');t.style.left=(b.left-m.left+40)+'px';t.style.top=(b.bottom-m.top+12)+'px';const k=document.getElementById('mk3');k.style.left=(b.right-m.left+18)+'px';k.style.top=(b.top-m.top-2)+'px';}
