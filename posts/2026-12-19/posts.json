@@ -1,0 +1,82 @@
+{
+ "delivery-text-scam": {
+  "pillar": "cyber",
+  "tag": "SCAM ALERT",
+  "kicker": "Holiday shopping week",
+  "headline": "That <span>missed delivery</span> text is a trap",
+  "cta": "Save this and share it with your team",
+  "visual": {
+   "type": "sms",
+   "from": "+1 (604) 555-0137",
+   "time": "Today 9:14 AM",
+   "text": "Canada Post: Your package could not be delivered. A $1.99 redelivery fee is due. Pay within 12 hours: <a>cpost-redeliver.info/pay</a>",
+   "marks": [
+    [
+     1,
+     470,
+     22
+    ],
+    [
+     2,
+     566,
+     250
+    ],
+    [
+     3,
+     566,
+     330
+    ]
+   ]
+  },
+  "points": [
+   {
+    "red": true,
+    "title": "Random number",
+    "text": "Real carriers don't text from personal numbers"
+   },
+   {
+    "red": true,
+    "title": "Tiny fee, short clock",
+    "text": "A small charge and a deadline rush you"
+   },
+   {
+    "red": true,
+    "title": "Look-alike link",
+    "text": "Not the carrier's real website"
+   }
+  ]
+ },
+ "google-profile-check": {
+  "pillar": "web",
+  "tag": "GET FOUND",
+  "kicker": "Before they call you",
+  "headline": "Customers check <span>this card</span> first",
+  "cta": "Get a free Google profile check",
+  "visual": {
+   "type": "gprofile",
+   "query": "computer repair near me",
+   "name": "Your Business Name",
+   "rating": "4.9",
+   "reviews": "38",
+   "category": "Computer repair",
+   "hours": "Closes 6 PM"
+  },
+  "points": [
+   {
+    "icon": "star",
+    "title": "Reply to reviews",
+    "text": "Every review, good or bad, within a week"
+   },
+   {
+    "icon": "pin",
+    "title": "Hours always right",
+    "text": "Update holiday hours before the day"
+   },
+   {
+    "icon": "cloud",
+    "title": "Fresh photos",
+    "text": "Add a real photo every month"
+   }
+  ]
+ }
+}

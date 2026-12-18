@@ -48,6 +48,25 @@ h1 span{background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);-webkit-backgr
 .n .nh{display:flex;justify-content:space-between;font-size:19px;color:#5F6368}
 .n .nb{font-size:25px;color:#202124;margin-top:5px;font-weight:bold}
 .n .ns{font-size:21px;color:#3C4043;margin-top:3px}
+/* text message mockup */
+.phone{position:relative;width:640px;background:#fff;border-radius:34px;box-shadow:0 18px 46px rgba(19,41,75,.16);overflow:visible}
+.phead{text-align:center;padding:24px 0 16px;border-bottom:1px solid #E8EAED}
+.phead .pav{width:58px;height:58px;border-radius:50%;background:#9AA0A6;color:#fff;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:bold}
+.phead b{font-size:23px}.phead small{display:block;color:#5F6368;font-size:18px;margin-top:2px}
+.pbody{padding:24px 28px 34px}
+.ptime{text-align:center;color:#5F6368;font-size:17px;margin-bottom:14px}
+.bub{background:#E9E9EB;color:#202124;border-radius:26px 26px 26px 8px;padding:20px 24px;font-size:24px;line-height:1.4;max-width:500px}
+.bub a{color:#1A73E8;text-decoration:underline}
+/* google profile mockup */
+.gp{position:relative;width:760px;background:#fff;border-radius:24px;box-shadow:0 18px 46px rgba(19,41,75,.16);padding:26px 30px 30px}
+.gbar{display:flex;align-items:center;gap:14px;border:1px solid #DADCE0;border-radius:40px;padding:14px 22px;font-size:23px;color:#202124}
+.gname{font-size:32px;font-weight:bold;margin-top:24px}
+.grate{font-size:21px;color:#5F6368;margin-top:6px}.grate b{color:#202124}.grate .st{color:#FBBC04;letter-spacing:2px}
+.ghours{font-size:21px;margin-top:8px;color:#5F6368}.ghours b{color:#188038}
+.gbtns{display:flex;gap:14px;margin-top:20px}
+.gbtns div{flex:1;text-align:center;border:1px solid #DADCE0;border-radius:30px;padding:12px 0;font-size:21px;color:#1A73E8;font-weight:bold}
+.gphotos{display:flex;gap:12px;margin-top:20px}
+.gphotos div{flex:1;height:96px;border-radius:14px}
 
 /* story format 1080x1920: content stacked in normal flow, clear of the top ~230px and bottom ~330px where Instagram shows its own buttons */
 body.story{height:1920px}
@@ -98,6 +117,15 @@ const PILLARS={
 };
 const svg=(n,col)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[n]}</svg>`;
 const MOCK={
+ sms:d=>`<div class="phone"><div class="phead"><div class="pav">?</div><b><span class="hl" id="m2">${d.from}</span></b><small>Text Message</small></div>
+  <div class="pbody"><div class="ptime">${d.time}</div><div class="bub">${d.text}</div></div>
+  ${(d.marks||[]).map(m=>`<div class="mark" style="left:${m[1]}px;top:${m[2]}px">${m[0]}</div>`).join('')}</div>`,
+ gprofile:d=>`<div class="gp"><div class="gbar">${svg('search','#5F6368').replace('<svg','<svg width="30" height="30"')}${d.query}</div>
+  <div class="gname">${d.name}</div><div class="grate"><b>${d.rating}</b> <span class="st">★★★★★</span> (${d.reviews} reviews) · ${d.category}</div>
+  <div class="ghours"><b>Open</b> · ${d.hours}</div>
+  <div class="gbtns"><div>Call</div><div>Website</div><div>Directions</div></div>
+  <div class="gphotos"><div style="background:linear-gradient(135deg,#06ACD1,#1783C6)"></div><div style="background:linear-gradient(135deg,#905A99,#D71671)"></div><div style="background:linear-gradient(135deg,#13294B,#3D4654)"></div></div>
+  ${(d.marks||[]).map(m=>`<div class="mark" style="left:${m[1]}px;top:${m[2]}px">${m[0]}</div>`).join('')}</div>`,
  email:d=>`<div class="mail"><div class="mbar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span>Inbox</span></div>
   <div class="mbody"><div class="subj"><span class="hl" id="m1">${d.subject}</span></div>
   <div class="from"><div class="av">${d.initial}</div><div><b>${d.name}</b><small><span class="hl" id="m2">${d.address}</span></small></div></div>
