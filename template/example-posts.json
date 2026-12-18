@@ -1,0 +1,30 @@
+{
+ "akaal-first-post": {
+  "pillar": "community", "tag": "WELCOME",
+  "kicker": "Tech tips for business owners",
+  "headline": "Less tech stress, <span>more business</span>",
+  "cta": "Follow for more tech tips",
+  "visual": {"type":"notifs","items":[
+    {"app":"Security alert","time":"now","icon":"shield","color":"#06ACD1","title":"Suspicious login blocked","text":"Someone tried your password from a new device"},
+    {"app":"Google Business Profile","time":"2m ago","icon":"star","color":"#905A99","title":"New 5-star review","text":"\"Fast, friendly and they explained everything\""},
+    {"app":"Backup","time":"9:00 AM","icon":"cloud","color":"#D71671","title":"All files backed up","text":"Every laptop and the shared drive are safe"}
+  ]},
+  "points": [
+   {"icon":"shield","title":"Cyber safety","text":"Stop scams before they cost you"},
+   {"icon":"search","title":"Get found online","text":"Websites and Google that bring customers"},
+   {"icon":"chip","title":"IT and AI tools","text":"The right tech, set up properly"}
+  ]
+ },
+ "sample-cyber-tip": {
+  "pillar": "cyber",
+  "kicker": "Scam alert",
+  "headline": "Spot the <span>3 red flags</span> in this email",
+  "cta": "Save this for your team",
+  "visual": {"type":"email","subject":"URGENT: Your account closes today","initial":"M","name":"Microsoft Support","address":"security@micros0ft-support.co","body":"We noticed unusual activity. Verify your account within 2 hours or all your files will be deleted.","button":"Verify now","link":"http://verify-login-365.co/ms"},
+  "points": [
+   {"red":true,"title":"Panic deadline","text":"Real companies don't threaten you"},
+   {"red":true,"title":"Fake sender","text":"micros0ft with a zero"},
+   {"red":true,"title":"Wrong link","text":"Hover first and check the address"}
+  ]
+ }
+}
