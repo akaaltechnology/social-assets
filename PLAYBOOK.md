@@ -1,6 +1,6 @@
 # Akaal Technology social media playbook
 
-Read this before making or scheduling any Akaal Technology post.
+Read this before making or scheduling any Akaal Technology post. The people version of this playbook, with the top 10 accounts to follow, is the Claude doc "Akaal Technology social media memory and playbook" (https://claude.ai/artifact/UdRXhwXMKsW2GtSyiogapV).
 
 ## Channels (Postiz connector in Claude)
 
@@ -32,7 +32,7 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
 
 - `template.html` + `render.py` + `logo.png`. Example data: `example-posts.json`.
 - Render: `python3 template/render.py posts.json out/` makes two files per post: `<name>.jpg` (1080 x 1350 feed post) and `<name>-story.jpg` (1080 x 1920 Story, content kept clear of the top 230 px and bottom 330 px).
-- Fixed layout: small logo top left, coloured topic tag top right, kicker + headline, a large picture panel with a realistic example (`email` or `notifs` mockup; add new mockup types as needed), three points with icons, a call-to-action button, navy footer with website and phone.
+- Fixed layout: small logo top left, coloured topic tag top right, kicker + headline, a large picture panel with a realistic example (mockups: `email`, `notifs`, `sms` text message, `gprofile` Google Business Profile card; add new types as needed), three points with icons, a call-to-action button, navy footer with website and phone.
 - Every post needs a realistic example picture and a call-to-action button. Do not repeat the same message twice on one graphic.
 - Topic tags: `cyber`, `news`, `web`, `ai`, `work`, `community`.
 
@@ -46,6 +46,13 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
 
 Posting times (Pacific): weekdays 7:30 am for posts, 6:00 pm for weekend Reels.
 
+## Accounts to learn from (checked Dec 2026)
+
+@cybersecuritygirl, @kurtthecyberguy, @getcybersafe (Instagram); Rachel Tobac (LinkedIn); @tony_does_local_seo, @darrenshawseo (Instagram); Google Search Central (YouTube); @therundownai (Instagram); Futurepedia (YouTube @futurepedia_io); @plainenglishtech (Instagram, small IT company peer).
+Hooks that work: quote the scam on screen; big hack, small-business lesson; POV humour; numbered series; "Comment KEYWORD" for a free guide.
+
 ## Log
 
 - 2026-12-18: Welcome post published on Facebook, Instagram and LinkedIn.
+- 2026-12-18: Welcome Story published on Instagram and Facebook.
+- 2026-12-19 and 2026-12-20: delivery text scam and Google profile check posts saved as drafts (Facebook, Instagram, LinkedIn, plus Stories).
