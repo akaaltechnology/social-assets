@@ -18,6 +18,8 @@ Google Business and X are not connected yet.
 - Business owners anywhere, not only in the Fraser Valley. Do not write local-only posts.
 - Plain English, friendly, honest. No hype, no invented statistics, clients or testimonials.
 - Phone number is always written `+1 833 356 0911`. Website: akaaltechnology.com.
+- Every image gets alt text describing what it shows (Postiz `attachments[].alt`).
+- Put the main search words in the first line of the caption (Instagram and LinkedIn search read captions); keep hashtags to 3 or 4 specific ones.
 - Run every caption through the humanizer rules and `instagram-agent/ig-human` (`humanize.py`, `detect.py`). It must PASS. No em dashes, 3 to 4 hashtags, one clear call to action.
 
 ## Content pillars (weekly mix)
