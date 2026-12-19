@@ -55,6 +55,10 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
    Every post is also shared as a Story on Instagram and Facebook (`post_type: story`, the `-story.jpg` image) at the same time. Story images carry a call-to-action button; a clickable link sticker cannot be added through Postiz, so the button is visual and the caption/profile carries the link and phone.
 4. The owner approves in Postiz. Never publish without the owner's approval.
 
+Share kit (owner asked for it with every post, Dec 2026): for each post write `posts/YYYY-MM-DD/share-kit.md` with (1) a personal LinkedIn version in the owner's first-person voice (a short story or observation, then the tip, then "message me or call +1 833 356 0911"), (2) a WhatsApp Status line for the image or Reel, and (3) a WhatsApp group message only for groups where business tips are welcome. Captions pass the humanizer check. Send the kit to the owner with the week's posts.
+
+Reach routine: owner reshares from personal LinkedIn and Facebook, gets 5 to 10 early likes and comments in the first hour, replies to every comment within the hour, and spends 15 minutes a day commenting on the accounts to follow. 2 to 3 Reels a week. Instagram Trial Reels switched on manually in the app.
+
 Posting times (Pacific): weekdays 7:30 am for posts, 6:00 pm for weekend Reels.
 
 ## Accounts to learn from (checked Dec 2026)
