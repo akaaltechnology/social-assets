@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:Arial,"Liberation Sans",sans-serif;color:#C9D3E3;position:relative;overflow:hidden;
+background:radial-gradient(700px 600px at 960px 100px,rgba(6,172,209,.30),transparent 70%),radial-gradient(800px 700px at 60px 1300px,rgba(215,22,113,.26),transparent 70%),#0B1A33}
+.bar{position:absolute;left:0;right:0;top:0;height:12px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
+.top{position:absolute;left:72px;right:72px;top:52px;display:flex;justify-content:space-between;align-items:center}
+.logo{width:270px}
+.pg{font-size:24px;font-weight:bold;letter-spacing:2px;color:#8FA0BA}
+.grad{background:linear-gradient(90deg,#06ACD1,#B57BC0,#FF4FA0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot{position:absolute;left:72px;right:72px;bottom:46px;display:flex;justify-content:space-between;font-size:24px;color:#8FA0BA}
+.swipe{color:#fff;font-weight:bold}
+/* cover */
+.cover .kick{position:absolute;left:72px;top:200px;font-size:28px;font-weight:bold;letter-spacing:4px;color:#6FD3EA}
+.cover h1{position:absolute;left:72px;right:72px;top:240px;font-size:96px;line-height:1.0;color:#fff;letter-spacing:-2px}
+.cover .date{position:absolute;left:72px;top:var(--dtop);font-size:34px;color:#fff;background:rgba(255,255,255,.1);padding:12px 24px;border-radius:40px}
+.cover .list{position:absolute;left:72px;right:72px;top:calc(var(--dtop) + 96px);display:flex;flex-direction:column;gap:12px}
+.cover .li{display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.1);border-radius:20px;padding:14px 24px;font-size:29px;color:#fff;font-weight:bold}
+.cover .li i{flex:none;width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:24px}
+/* news */
+.num{position:absolute;left:72px;top:160px;width:96px;height:96px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:bold;color:#fff}
+.tag{position:absolute;left:190px;top:168px;font-size:24px;font-weight:bold;letter-spacing:2px;color:#fff;padding:10px 20px;border-radius:30px}
+.dt{position:absolute;left:190px;top:216px;font-size:24px;color:#8FA0BA}
+.news h2{position:absolute;left:72px;right:72px;top:300px;font-size:64px;line-height:1.08;color:#fff;letter-spacing:-1px}
+.art{position:absolute;right:72px;top:150px;width:120px;height:120px;border-radius:30px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08)}
+.art svg{width:70px;height:70px}
+.what{position:absolute;left:72px;right:72px;top:var(--wtop);font-size:32px;line-height:1.4;color:#D6DEEA}
+.mean{position:absolute;left:72px;right:72px;bottom:150px;background:#fff;color:#13294B;border-radius:26px;padding:28px 32px}
+.mean b{display:block;font-size:24px;letter-spacing:2px;color:#D71671;margin-bottom:10px}
+.mean p{font-size:31px;line-height:1.35;font-weight:bold}
+.src{position:absolute;left:72px;right:72px;bottom:98px;font-size:22px;color:#8FA0BA}
+/* story visual */
+.vis{position:absolute;left:72px;right:72px;top:var(--vtop);bottom:var(--vbot);display:flex;align-items:center;justify-content:center}
+.nt{width:820px;background:#fff;border-radius:28px;padding:26px 30px;display:flex;gap:22px;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,.4);color:#202124;position:relative}
+.nt .ni{flex:none;width:80px;height:80px;border-radius:20px;display:flex;align-items:center;justify-content:center}
+.nt .ni svg{width:44px;height:44px}
+.nt .h{display:flex;justify-content:space-between;font-size:22px;color:#5F6368}
+.nt .t{font-size:30px;font-weight:bold;margin-top:4px}
+.nt .x{font-size:25px;color:#3C4043;margin-top:4px}
+.badge{position:absolute;right:-14px;top:-22px;background:#D93025;color:#fff;font-weight:bold;font-size:22px;letter-spacing:1px;padding:8px 16px;border-radius:12px;transform:rotate(4deg)}
+.chart{width:820px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1);border-radius:28px;padding:20px 26px}
+.chart .cl{font-size:22px;color:#8FA0BA;margin-bottom:6px}
+/* cta */
+.cta h1{position:absolute;left:72px;right:72px;top:250px;font-size:90px;line-height:1.05;color:#fff}
+.cta .sub{position:absolute;left:72px;right:72px;top:520px;font-size:36px;line-height:1.4}
+.cta .btn{position:absolute;left:72px;top:720px;font-size:40px;font-weight:bold;color:#fff;padding:30px 48px;border-radius:60px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
+.cta .ph{position:absolute;left:72px;top:880px;font-size:62px;font-weight:bold;color:#fff}
+.cta .web{position:absolute;left:72px;top:965px;font-size:34px}
+.cta .follow{position:absolute;left:72px;right:72px;top:1080px;font-size:32px;color:#fff;background:rgba(255,255,255,.08);border-radius:20px;padding:22px 28px}
+</style></head><body><div class="bar"></div>
+<div class="top"><img class="logo" src="logo.png"><div class="pg" id="pg"></div></div>
+<div id="main"></div>
+<div class="foot"><span>akaaltechnology.com · +1 833 356 0911</span><span class="swipe" id="sw"></span></div>
+<script>
+const I={shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',wall:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',card:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 16a3.5 3.5 0 0 1 7 0M15 10h3M15 13h3"/>'};
+const svg=(n,c)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
+const S=window.SLIDE,N=window.TOTAL;
+document.getElementById('pg').textContent=S.i+' / '+N;
+document.getElementById('sw').textContent=S.i<N?'Swipe →':'';
+const m=document.getElementById('main');
+if(S.kind==='cover'){document.body.classList.add('cover');
+ m.innerHTML=`<div class="kick">${S.kicker}</div><h1 id="ch">${S.title}</h1><div class="date">${S.date}</div><div class="list">${S.items.map((t,k)=>`<div class="li"><i style="background:${S.colors[k%S.colors.length]}">${k+1}</i>${t}</div>`).join('')}</div>`;
+ document.body.style.setProperty('--dtop',(document.getElementById('ch').getBoundingClientRect().bottom+30)+'px');}
+else if(S.kind==='news'){document.body.classList.add('news');
+ m.innerHTML=`<div class="num" style="background:${S.color}">${S.n}</div><div class="tag" style="background:${S.color}">${S.tag}</div><div class="dt">${S.date}</div><div class="art">${svg(S.icon,S.color)}</div><h2 id="h2">${S.title}</h2><div class="what" id="what">${S.what}</div><div class="mean"><b>WHAT IT MEANS FOR YOU</b><p>${S.mean}</p></div><div class="src">Source: ${S.source}</div>`;
+ const h=document.getElementById('h2').getBoundingClientRect();document.body.style.setProperty('--wtop',(h.bottom+36)+'px');
+ if(S.visual){const v=S.visual;let html='';
+  if(v.type==='notif') html=`<div class="nt"><div class="ni" style="background:${v.color}">${svg(v.icon,'#fff')}</div><div style="flex:1"><div class="h"><span>${v.app}</span><span>${v.time}</span></div><div class="t">${v.title}</div><div class="x">${v.text}</div></div>${v.badge?`<div class="badge">${v.badge}</div>`:''}</div>`;
+  if(v.type==='chart') html=`<div class="chart"><div class="cl">${v.label}</div><svg viewBox="0 0 760 170" width="760" height="170"><polyline points="${v.points}" fill="none" stroke="#06ACD1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><line x1="0" y1="165" x2="760" y2="165" stroke="rgba(255,255,255,.2)" stroke-width="2"/></svg></div>`;
+  const w=document.getElementById('what').getBoundingClientRect(), mn=document.querySelector('.mean').getBoundingClientRect();
+  const d=document.createElement('div');d.className='vis';d.innerHTML=html;m.appendChild(d);
+  document.body.style.setProperty('--vtop',(w.bottom+20)+'px');document.body.style.setProperty('--vbot',(1350-mn.top+20)+'px');}}
+else {document.body.classList.add('cta');
+ m.innerHTML=`<h1>${S.title}</h1><div class="sub">${S.sub}</div><div class="btn">${S.button} →</div><div class="ph">+1 833 356 0911</div><div class="web">akaaltechnology.com</div><div class="follow">${S.follow}</div>`;}
+</script></body></html>

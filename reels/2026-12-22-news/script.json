@@ -1,0 +1,10 @@
+[
+ {"id":"hook","say":"Six tech stories business owners need to know this week."},
+ {"id":"n1","say":"One. A phishing kit took over Microsoft 365 accounts eighteen seconds after a single click. Use passkeys, and confirm payment requests by phone."},
+ {"id":"n2","say":"Two. A Cisco firewall flaw rated ten out of ten is under attack. If you run a Cisco firewall, patch it today."},
+ {"id":"n3","say":"Three. The one password breach started with a fake job interview. Never run files from strangers on a work computer."},
+ {"id":"n4","say":"Four. Booking dot com says ID photos and selfies may be exposed. Expect fake booking messages, and don't tap their links."},
+ {"id":"n5","say":"Five. ChatGPT's new Skydive mode can click and type in your Mac apps. Close client files before you let it work."},
+ {"id":"n6","say":"Six. Google's December update is still rolling out. If your traffic dips, don't panic. Wait until it's done."},
+ {"id":"cta","say":"Not sure which of these affect you? Call Akaal Technology for a free tech check. Follow for this roundup every Tuesday."}
+]

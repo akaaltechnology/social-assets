@@ -59,6 +59,8 @@ Share kit (owner asked for it with every post, Dec 2026): for each post write `p
 
 Reach routine: owner reshares from personal LinkedIn and Facebook, gets 5 to 10 early likes and comments in the first hour, replies to every comment within the hour, and spends 15 minutes a day commenting on the accounts to follow. 2 to 3 Reels a week. Instagram Trial Reels switched on manually in the app.
 
+Tuesday = weekly tech news (owner's rule, Dec 2026): one carousel of the week's tech stories that matter to business owners (cover with the list, one slide per story with what happened, a story graphic, "What it means for you", source and date, then a call-to-action slide), rendered with `template/render_carousel.py slides.json out/`, plus a matching Reel of the same stories. Only stories checked against a named source; say who reported it.
+
 Posting times (Pacific): weekdays 7:30 am for posts, 6:00 pm for weekend Reels.
 
 ## Accounts to learn from (checked Dec 2026)

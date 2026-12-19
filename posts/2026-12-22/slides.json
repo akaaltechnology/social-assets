@@ -1,0 +1,157 @@
+[
+ {
+  "kind": "cover",
+  "kicker": "WEEKLY TECH NEWS",
+  "title": "6 tech stories <span class='grad'>business owners</span> should know",
+  "date": "Week of Dec 14, 2026",
+  "colors": [
+   "#D93025",
+   "#1783C6",
+   "#905A99",
+   "#D71671",
+   "#06ACD1",
+   "#188038"
+  ],
+  "items": [
+   "Microsoft 365 accounts hijacked in 18 seconds",
+   "Cisco firewall flaw under attack",
+   "A fake job interview led to a breach",
+   "Booking.com ID data exposed",
+   "ChatGPT can now drive your Mac",
+   "Google's December update is live"
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 1,
+  "color": "#D93025",
+  "tag": "CYBER SAFETY",
+  "date": "Reported Dec 15",
+  "icon": "mail",
+  "title": "Microsoft 365 accounts taken over <span class='grad'>18 seconds</span> after one click",
+  "what": "Researchers at Huntress tracked a phishing kit used against 2,800+ Microsoft 365 accounts in 265 organizations. The emails look like invoices or shared files from real contacts.",
+  "mean": "Use passkeys or an authenticator app, and confirm any payment request by phone on a number you already know.",
+  "source": "BleepingComputer, Dec 15, 2026 (Huntress research)",
+  "visual": {
+   "type": "notif",
+   "app": "Outlook",
+   "time": "9:41 AM",
+   "icon": "mail",
+   "color": "#1783C6",
+   "title": "Invoice_December.pdf was shared with you",
+   "text": "From a contact you know. Review and sign before 5 PM.",
+   "badge": "PHISHING"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 2,
+  "color": "#1783C6",
+  "tag": "PATCH NOW",
+  "date": "Cisco warning Dec 16",
+  "icon": "wall",
+  "title": "Cisco firewall flaw rated <span class='grad'>10 out of 10</span> is being exploited",
+  "what": "The bug affects Cisco ASA and Firepower Threat Defense firewalls with VPN turned on. Attackers can take full control without a password.",
+  "mean": "Running a Cisco firewall? Check your model and software version today and install the fix right away.",
+  "source": "Cisco advisory and CISA, Dec 16, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "Firewall status",
+   "time": "Dec 16",
+   "icon": "wall",
+   "color": "#1783C6",
+   "title": "Severity 10.0 (critical)",
+   "text": "Remote access VPN on \u00b7 update available",
+   "badge": "UNDER ATTACK"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 3,
+  "color": "#905A99",
+  "tag": "SCAM ALERT",
+  "date": "Root cause shared Dec 17",
+  "icon": "user",
+  "title": "A fake job interview led to the <span class='grad'>1Password breach</span>",
+  "what": "A developer ran a \"coding test\" from a fake recruiter. It stole a login token, and attackers used it to copy some customer records. Password vaults were not accessed.",
+  "mean": "Never run tests, files or apps from strangers on a computer you use for work.",
+  "source": "1Password incident report, Dec 17, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "LinkedIn",
+   "time": "2:14 PM",
+   "icon": "user",
+   "color": "#905A99",
+   "title": "Recruiter: Great call! One last step",
+   "text": "Download and run this coding test on your laptop today.",
+   "badge": "FAKE"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 4,
+  "color": "#D71671",
+  "tag": "DATA BREACH",
+  "date": "Confirmed Dec 17",
+  "icon": "card",
+  "title": "Booking.com warns <span class='grad'>ID photos and selfies</span> may be exposed",
+  "what": "A third-party ID verification provider was breached. Booking.com says its own systems were not affected, but users who verified their ID are being notified.",
+  "mean": "Expect fake \"booking problem\" messages. Don't tap links; open the app or website yourself.",
+  "source": "BleepingComputer, Dec 17, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "Messages",
+   "time": "10:02 AM",
+   "icon": "card",
+   "color": "#D71671",
+   "title": "Problem with your reservation",
+   "text": "Verify your card within 12 hours or the booking is cancelled.",
+   "badge": "SCAM"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 5,
+  "color": "#06ACD1",
+  "tag": "AI & TOOLS",
+  "date": "Launched Dec 14",
+  "icon": "chip",
+  "title": "ChatGPT's <span class='grad'>Skydive</span> can click and type in your Mac apps",
+  "what": "The new mode watches your screen and works your apps from voice or typed requests. For now it's Mac only, on Pro and Business Premium plans.",
+  "mean": "AI that can see your screen sees everything on it. Close client files before letting it work.",
+  "source": "OpenAI via MacRumors and The Verge, Dec 14, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "ChatGPT",
+   "time": "now",
+   "icon": "chip",
+   "color": "#06ACD1",
+   "title": "Skydive is using your Mac",
+   "text": "Watching your screen \u00b7 clicking and typing in Mail"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 6,
+  "color": "#188038",
+  "tag": "GOOGLE",
+  "date": "Confirmed Dec 16",
+  "icon": "search",
+  "title": "Google's December core update is <span class='grad'>still rolling out</span>",
+  "what": "Google says it began on Dec 2 and may take up to 3 weeks. Rankings can jump around until it's done.",
+  "mean": "Seeing a drop in Google traffic? Don't change your site in a panic. Compare a week after it finishes.",
+  "source": "Google Search Status Dashboard, Dec 16, 2026",
+  "visual": {
+   "type": "chart",
+   "label": "Example: daily Google clicks during a core update",
+   "points": "0,60 60,58 120,70 180,52 240,110 300,95 360,140 420,90 480,120 540,70 600,85 660,60 720,55 760,57"
+  }
+ },
+ {
+  "kind": "cta",
+  "title": "Not sure if any of this <span class='grad'>affects you?</span>",
+  "sub": "We'll check your email security, firewall and Google listing, and tell you in plain English what needs fixing.",
+  "button": "Book a free tech check",
+  "follow": "Follow for this roundup every Tuesday."
+ }
+]

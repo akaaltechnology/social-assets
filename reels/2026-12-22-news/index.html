@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/><script src="assets/gsap.min.js"></script><style>@font-face{font-family:"Brand";src:url("assets/fonts/LiberationSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Brand";src:url("assets/fonts/LiberationSans-Bold.ttf");font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1A33}
+#root{position:relative;width:1080px;height:1920px;font-family:"Brand",Arial,sans-serif;color:#fff;overflow:hidden}
+.bg{position:absolute;inset:0;background:radial-gradient(700px 600px at 900px 300px,rgba(6,172,209,.30),transparent 70%),radial-gradient(800px 700px at 100px 1600px,rgba(215,22,113,.28),transparent 70%),#0B1A33}
+.bar{position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
+.logo{position:absolute;left:120px;top:296px;width:330px}
+.scene{position:absolute;left:120px;top:400px;width:768px}
+.big{font-size:80px;font-weight:700;line-height:1.08;letter-spacing:-1px;margin-bottom:40px}
+.grad{background:linear-gradient(90deg,#06ACD1,#B57BC0,#FF4FA0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.login{position:relative;width:660px;background:#fff;color:#202124;border-radius:30px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.lt{font-size:36px;font-weight:700;margin-bottom:20px}
+.field{border:2px solid #DADCE0;border-radius:14px;padding:14px 20px;font-size:28px;margin-bottom:16px}
+.fl{display:block;font-size:28px;color:#5F6368}.dots{display:inline-block;letter-spacing:4px}
+.lbtn{background:#1A73E8;color:#fff;text-align:center;font-weight:700;font-size:32px;padding:18px;border-radius:14px}
+.stamp{position:absolute;left:90px;top:150px;font-size:66px;font-weight:700;padding:14px 28px;border:8px solid;border-radius:16px;background:rgba(255,255,255,.92)}
+.stamp.red{color:#D93025;border-color:#D93025}.stamp.green{color:#188038;border-color:#188038;top:20px;left:200px;font-size:60px}
+.pill{display:inline-block;background:#D93025;color:#fff;font-weight:700;font-size:30px;letter-spacing:2px;padding:12px 24px;border-radius:40px}
+.ttl{font-size:76px;font-weight:700;margin:18px 0 24px}
+.pipe{margin-bottom:10px}.pl{font-size:30px;color:#B9C4D6;margin:6px 0 26px}.pl.c{margin:10px 0 18px}
+.rowc{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.15);border-radius:18px;padding:22px 26px;font-size:36px;font-weight:700;width:660px}
+.rowc.l{width:auto;background:#F1F3F4;color:#202124;border:none}
+.off{color:#fff;background:#D93025;padding:8px 18px;border-radius:12px;font-size:32px}
+.money{margin-top:22px}.money span{font-size:120px;font-weight:700;color:#FF5A4E;line-height:1}.money small{display:block;font-size:34px;color:#D0D7E2;margin-top:6px}
+.src{font-size:28px;color:#8FA0BA;margin-top:14px;width:660px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;width:660px}
+.rx{height:62px;border-radius:18px;background:rgba(255,255,255,.12);color:#9FB0C8;font-size:44px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.inbox{display:flex;gap:26px;align-items:center;background:#fff;color:#202124;border-radius:26px;padding:30px;width:660px;font-size:36px}
+.ib{width:100px;height:100px;border-radius:22px;background:#1783C6;color:#fff;font-size:60px;display:flex;align-items:center;justify-content:center}
+.offt{color:#D93025;font-weight:700}
+.sw{width:100px;height:56px;border-radius:30px;background:#BDC1C6;position:relative}.sw i{position:absolute;left:5px;top:5px;width:46px;height:46px;border-radius:50%;background:#fff;display:block}
+.login.ok{padding-top:130px}.note{font-size:32px;margin-top:22px;color:#3D4654;font-weight:700}
+.btn{display:inline-block;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671);font-weight:700;font-size:42px;padding:32px 44px;border-radius:60px;box-shadow:0 14px 40px rgba(215,22,113,.4)}
+.ph{font-size:64px;font-weight:700;margin-top:50px}.web{font-size:36px;color:#B9C4D6;margin-top:12px}
+.cap{position:absolute;left:120px;top:1180px;width:660px;text-align:center}
+.cap span{display:inline-block;background:#FFD23F;color:#0B1A33;font-size:42px;font-weight:700;padding:10px 22px;border-radius:12px}
+.kick{font-size:30px;font-weight:700;letter-spacing:4px;color:#6FD3EA;margin-bottom:12px}
+.list{display:flex;flex-direction:column;gap:12px;width:740px}
+.li{display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.12);border-radius:18px;padding:12px 20px;font-size:30px;font-weight:700}
+.li i{flex:none;width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:26px}
+.hd{display:flex;gap:20px;align-items:center;margin-bottom:22px}
+.num{width:100px;height:100px;border-radius:26px;display:flex;align-items:center;justify-content:center;font-size:60px;font-weight:700}
+.tag{display:inline-block;font-size:28px;font-weight:700;letter-spacing:2px;padding:8px 18px;border-radius:30px}
+.dt{font-size:28px;color:#8FA0BA;margin-top:8px}
+.h2{font-size:62px;font-weight:700;line-height:1.08;letter-spacing:-1px;margin-bottom:30px}
+.nt{position:relative;width:660px;background:#fff;border-radius:26px;padding:22px 24px;display:flex;gap:18px;align-items:center;color:#202124;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.nt .ni{flex:none;width:76px;height:76px;border-radius:18px;display:flex;align-items:center;justify-content:center}
+.nt .h{display:flex;justify-content:space-between;font-size:28px;color:#5F6368}.nt .t{font-size:30px;font-weight:700;margin-top:2px}.nt .x{font-size:28px;color:#3C4043;margin-top:2px}
+.badge{position:absolute;right:-10px;top:-24px;background:#D93025;color:#fff;font-weight:700;font-size:28px;letter-spacing:1px;padding:8px 16px;border-radius:12px}
+.chart{width:660px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);border-radius:24px;padding:18px 20px}.cl{font-size:28px;color:#B9C4D6;margin-bottom:6px}
+.do{margin-top:28px;width:660px;background:#FFD23F;color:#0B1A33;border-radius:22px;padding:20px 24px;font-size:32px;font-weight:700;line-height:1.3}
+.do b{display:block;font-size:28px;letter-spacing:2px;margin-bottom:4px}
+.src{width:660px;font-size:28px;color:#8FA0BA;margin-top:14px}
+.fol{font-size:34px;margin-top:40px;color:#fff;background:rgba(255,255,255,.08);border-radius:18px;padding:18px 24px;display:inline-block}
+.cap{top:1185px}.cap span{background:#fff;font-size:36px}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="60.8" data-width="1080" data-height="1920">
+<div id="bg" class="clip bg" data-start="0" data-duration="60.8" data-track-index="0"></div>
+<div id="bar" class="clip bar" data-start="0" data-duration="60.8" data-track-index="0"></div>
+<img id="logo" class="clip logo" src="assets/logo.png" data-start="0" data-duration="60.8" data-track-index="0"/>
+<div id="s_hook" class="clip scene" data-start="0" data-duration="3.501" data-track-index="1"><div class="in"><div class="kick">WEEKLY TECH NEWS</div><div class="big">6 tech stories<br><span class="grad">you need to know</span></div><div class="list"><div class="li" id="li0"><i style="background:#D93025">1</i>Microsoft 365 accounts hijacked in 18 seconds</div><div class="li" id="li1"><i style="background:#1783C6">2</i>Cisco firewall flaw under attack</div><div class="li" id="li2"><i style="background:#905A99">3</i>A fake job interview led to a breach</div><div class="li" id="li3"><i style="background:#D71671">4</i>Booking.com ID data exposed</div><div class="li" id="li4"><i style="background:#06ACD1">5</i>ChatGPT can now drive your Mac</div><div class="li" id="li5"><i style="background:#188038">6</i>Google's December update is live</div></div></div></div><div id="s_n1" class="clip scene" data-start="3.501" data-duration="10.597" data-track-index="1"><div class="in">
+<div class="hd"><div class="num" style="background:#D93025">1</div><div><div class="tag" style="background:#D93025">CYBER SAFETY</div><div class="dt">Reported Dec 15</div></div></div>
+<div class="h2">Microsoft 365 accounts hijacked in <span class='grad'>18 seconds</span></div><div class="nt" id="v1"><div class="ni" style="background:#1783C6"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div style="flex:1"><div class="h"><span>Outlook</span><span>9:41 AM</span></div><div class="t">Invoice_December.pdf was shared with you</div><div class="x">From a contact you know. Review and sign before 5 PM.</div></div><div class="badge" id="b1" data-layout-allow-overlap>PHISHING</div></div>
+<div class="do" id="do1"><b>DO THIS</b>Use passkeys or an authenticator app, and confirm any payment request by phone on a number you already know.</div><div class="src">Source: BleepingComputer, Dec 15, 2026 (Huntress research)</div></div></div><div id="s_n2" class="clip scene" data-start="14.098" data-duration="7.333" data-track-index="1"><div class="in">
+<div class="hd"><div class="num" style="background:#1783C6">2</div><div><div class="tag" style="background:#1783C6">PATCH NOW</div><div class="dt">Cisco warning Dec 16</div></div></div>
+<div class="h2">Cisco firewall flaw rated <span class='grad'>10 out of 10</span></div><div class="nt" id="v2"><div class="ni" style="background:#1783C6"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"/></svg></div><div style="flex:1"><div class="h"><span>Firewall status</span><span>Dec 16</span></div><div class="t">Severity 10.0 (critical)</div><div class="x">Remote access VPN on · update available</div></div><div class="badge" id="b2" data-layout-allow-overlap>UNDER ATTACK</div></div>
+<div class="do" id="do2"><b>DO THIS</b>Running a Cisco firewall? Check your model and software version today and install the fix right away.</div><div class="src">Source: Cisco advisory and CISA, Dec 16, 2026</div></div></div><div id="s_n3" class="clip scene" data-start="21.431" data-duration="7.354" data-track-index="1"><div class="in">
+<div class="hd"><div class="num" style="background:#905A99">3</div><div><div class="tag" style="background:#905A99">SCAM ALERT</div><div class="dt">Root cause shared Dec 17</div></div></div>
+<div class="h2">A fake job interview led to the <span class='grad'>1Password breach</span></div><div class="nt" id="v3"><div class="ni" style="background:#905A99"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div style="flex:1"><div class="h"><span>LinkedIn</span><span>2:14 PM</span></div><div class="t">Recruiter: Great call! One last step</div><div class="x">Download and run this coding test on your laptop today.</div></div><div class="badge" id="b3" data-layout-allow-overlap>FAKE</div></div>
+<div class="do" id="do3"><b>DO THIS</b>Never run tests, files or apps from strangers on a computer you use for work.</div><div class="src">Source: 1Password incident report, Dec 17, 2026</div></div></div><div id="s_n4" class="clip scene" data-start="28.785" data-duration="8.378" data-track-index="1"><div class="in">
+<div class="hd"><div class="num" style="background:#D71671">4</div><div><div class="tag" style="background:#D71671">DATA BREACH</div><div class="dt">Confirmed Dec 17</div></div></div>
+<div class="h2">Booking.com: <span class='grad'>ID photos</span> may be exposed</div><div class="nt" id="v4"><div class="ni" style="background:#D71671"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 16a3.5 3.5 0 0 1 7 0M15 10h3M15 13h3"/></svg></div><div style="flex:1"><div class="h"><span>Messages</span><span>10:02 AM</span></div><div class="t">Problem with your reservation</div><div class="x">Verify your card within 12 hours or the booking is cancelled.</div></div><div class="badge" id="b4" data-layout-allow-overlap>SCAM</div></div>
+<div class="do" id="do4"><b>DO THIS</b>Expect fake "booking problem" messages. Don't tap links; open the app or website yourself.</div><div class="src">Source: BleepingComputer, Dec 17, 2026</div></div></div><div id="s_n5" class="clip scene" data-start="37.163" data-duration="7.332" data-track-index="1"><div class="in">
+<div class="hd"><div class="num" style="background:#06ACD1">5</div><div><div class="tag" style="background:#06ACD1">AI & TOOLS</div><div class="dt">Launched Dec 14</div></div></div>
+<div class="h2">ChatGPT can now <span class='grad'>drive your Mac</span></div><div class="nt" id="v5"><div class="ni" style="background:#06ACD1"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3"/></svg></div><div style="flex:1"><div class="h"><span>ChatGPT</span><span>now</span></div><div class="t">Skydive is using your Mac</div><div class="x">Watching your screen · clicking and typing in Mail</div></div></div>
+<div class="do" id="do5"><b>DO THIS</b>AI that can see your screen sees everything on it. Close client files before letting it work.</div><div class="src">Source: OpenAI via MacRumors and The Verge, Dec 14, 2026</div></div></div><div id="s_n6" class="clip scene" data-start="44.495" data-duration="6.672" data-track-index="1"><div class="in">
+<div class="hd"><div class="num" style="background:#188038">6</div><div><div class="tag" style="background:#188038">GOOGLE</div><div class="dt">Confirmed Dec 16</div></div></div>
+<div class="h2">Google's update is <span class='grad'>still rolling out</span></div><div class="chart" id="v6"><div class="cl">Example: daily Google clicks during a core update</div><svg viewBox="0 0 760 170" width="620" height="140"><polyline id="pl6" points="0,60 60,58 120,70 180,52 240,110 300,95 360,140 420,90 480,120 540,70 600,85 660,60 720,55 760,57" fill="none" stroke="#06ACD1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400"/></svg></div>
+<div class="do" id="do6"><b>DO THIS</b>Seeing a drop in Google traffic? Don't change your site in a panic. Compare a week after it finishes.</div><div class="src">Source: Google Search Status Dashboard, Dec 16, 2026</div></div></div><div id="s_cta" class="clip scene" data-start="51.167" data-duration="9.633" data-track-index="1"><div class="in"><div class="big">Not sure if this<br><span class="grad">affects you?</span></div><div class="btn" id="btn">Book a free tech check →</div><div class="ph">+1 833 356 0911</div><div class="web">akaaltechnology.com</div><div class="fol">New roundup every Tuesday</div></div></div>
+<audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="60.8" data-track-index="4"></audio>
+</div><script>const tl=gsap.timeline({paused:true});
+tl.fromTo("#s_hook .big",{y:40,opacity:0},{y:0,opacity:1,duration:0.3},0.05);
+tl.fromTo("#s_hook .li",{x:-60,opacity:0},{x:0,opacity:1,duration:0.25,stagger:0.3},0.5);
+tl.fromTo("#s_n1 .hd, #s_n1 .h2",{y:50,opacity:0},{y:0,opacity:1,duration:0.3,stagger:0.1},3.501);
+tl.fromTo("#v1",{y:80,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"},4.62);
+tl.fromTo("#b1",{scale:0,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"back.out(3)"},5.22);
+tl.fromTo("#do1",{y:40,opacity:0},{y:0,opacity:1,duration:0.35},9.31);
+tl.fromTo("#s_n2 .hd, #s_n2 .h2",{y:50,opacity:0},{y:0,opacity:1,duration:0.3,stagger:0.1},14.098);
+tl.fromTo("#v2",{y:80,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"},15.22);
+tl.fromTo("#b2",{scale:0,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"back.out(3)"},15.82);
+tl.fromTo("#do2",{y:40,opacity:0},{y:0,opacity:1,duration:0.35},18.11);
+tl.fromTo("#s_n3 .hd, #s_n3 .h2",{y:50,opacity:0},{y:0,opacity:1,duration:0.3,stagger:0.1},21.431);
+tl.fromTo("#v3",{y:80,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"},22.55);
+tl.fromTo("#b3",{scale:0,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"back.out(3)"},23.15);
+tl.fromTo("#do3",{y:40,opacity:0},{y:0,opacity:1,duration:0.35},25.46);
+tl.fromTo("#s_n4 .hd, #s_n4 .h2",{y:50,opacity:0},{y:0,opacity:1,duration:0.3,stagger:0.1},28.785);
+tl.fromTo("#v4",{y:80,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"},29.91);
+tl.fromTo("#b4",{scale:0,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"back.out(3)"},30.51);
+tl.fromTo("#do4",{y:40,opacity:0},{y:0,opacity:1,duration:0.35},33.38);
+tl.fromTo("#s_n5 .hd, #s_n5 .h2",{y:50,opacity:0},{y:0,opacity:1,duration:0.3,stagger:0.1},37.163);
+tl.fromTo("#v5",{y:80,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"},38.28);
+tl.fromTo("#do5",{y:40,opacity:0},{y:0,opacity:1,duration:0.35},41.18);
+tl.fromTo("#s_n6 .hd, #s_n6 .h2",{y:50,opacity:0},{y:0,opacity:1,duration:0.3,stagger:0.1},44.495);
+tl.fromTo("#v6",{y:80,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"},45.62);
+tl.to("#pl6",{strokeDashoffset:0,duration:2.2,ease:"none"},45.82);
+tl.fromTo("#do6",{y:40,opacity:0},{y:0,opacity:1,duration:0.35},48.15);
+tl.fromTo("#s_cta .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.35},51.167);
+tl.to("#btn",{scale:1.07,duration:0.45,yoyo:true,repeat:5,ease:"sine.inOut"},52.167);
+window.__timelines["main"]=tl; tl.seek(0);</script></body></html>
