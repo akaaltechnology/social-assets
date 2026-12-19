@@ -68,6 +68,18 @@ h1 span{background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);-webkit-backgr
 .gphotos{display:flex;gap:12px;margin-top:20px}
 .gphotos div{flex:1;height:96px;border-radius:14px}
 
+/* dark theme (matches the Reels): POST.theme = "dark" */
+body.dark{background:radial-gradient(700px 600px at 950px 120px,rgba(6,172,209,.30),transparent 70%),radial-gradient(800px 700px at 80px 1250px,rgba(215,22,113,.26),transparent 70%),#0B1A33;color:#C9D3E3}
+body.dark .glow{display:none}
+body.dark h1{color:#fff}
+body.dark h1 span{background:linear-gradient(90deg,#06ACD1,#B57BC0,#FF4FA0);-webkit-background-clip:text;background-clip:text}
+body.dark .kicker{color:#6FD3EA}
+body.dark .visual{background:linear-gradient(135deg,rgba(6,172,209,.16),rgba(144,90,153,.16) 60%,rgba(215,22,113,.16));border:2px solid rgba(255,255,255,.08)}
+body.dark .pt b{color:#fff}
+body.dark .foot{background:#071226}
+body.dark.story .foot .r{color:#fff}
+body.dark.story:after{background:linear-gradient(180deg,rgba(7,18,38,0),#071226 70%)}
+body.dark .tag{background:#D93025}
 /* story format 1080x1920: content stacked in normal flow, clear of the top ~230px and bottom ~330px where Instagram shows its own buttons */
 body.story{height:1920px}
 body.story .top{padding-top:230px}
@@ -136,6 +148,7 @@ const MOCK={
 };
 const P=window.POST, pl=PILLARS[P.pillar];
 if(window.FORMAT==='story')document.body.classList.add('story');
+if(window.POST&&window.POST.theme==='dark')document.body.classList.add('dark');
 document.body.style.setProperty('--c',pl.c);document.body.style.setProperty('--tint',pl.tint);
 document.getElementById('tag').innerHTML=svg(pl.icon,'#fff')+(P.tag||pl.label);
 document.getElementById('kicker').textContent=P.kicker||'';

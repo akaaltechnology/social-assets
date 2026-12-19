@@ -44,6 +44,7 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
 - Every post needs a realistic example picture and a call-to-action button. Do not repeat the same message twice on one graphic.
 - Call to action: the graphic's button is not clickable (Facebook and Instagram allow clickable buttons only on ads and profiles). Button text always asks for contact ("Book a free website check", "Call for a free security check"), never "save" or "share". The caption repeats it: "Call +1 833 356 0911 or tap Call on our profile." Story captions start with "STORY:".
 - Profile buttons (owner sets once): Facebook Page "Call now" action button with +1 833 356 0911; Instagram contact options (phone, email) shown; LinkedIn page "Contact us" button to akaaltechnology.com.
+- Dark theme: add `"theme": "dark"` to a post to match the Reels' navy look (owner approved Dec 2026). The logo sits straight on the dark background, never in a white box.
 - Topic tags: `cyber`, `news`, `web`, `ai`, `work`, `community`.
 
 ## Publishing flow
