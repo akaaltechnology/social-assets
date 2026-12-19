@@ -28,6 +28,13 @@ Cyber safety 25%, tech news explained 20%, websites and Google 20%, AI and tools
 
 Shorts and Reels: our own voiceover and graphics. Never repost clips from podcasts or interviews. Quote big-tech news as on-screen text with the source named.
 
+## Video tools (all free, installed Dec 2026)
+
+- HyperFrames (github.com/heygen-com/hyperframes, Apache 2.0): `npm i -g hyperframes`; render HTML compositions to MP4 (`npx hyperframes render`). Reels are 1080 x 1920 in the brand template.
+- Kokoro voice (github.com/hexgrad/kokoro, Apache 2.0) through `kokoro-onnx`; model files from github.com/thewh1teagle/kokoro-onnx releases (`kokoro-v1.0.onnx`, `voices-v1.0.bin`).
+- Captions: timed per line from the Kokoro audio. faster-whisper (github.com/SYSTRAN/faster-whisper) is installed but its models need huggingface.co, which this workspace blocks.
+- FFmpeg for joining audio and video. MoneyPrinterTurbo (github.com/harry0703/MoneyPrinterTurbo) and Remotion (github.com/remotion-dev/remotion, free up to 3 people) are installed as backups.
+
 ## Post template (`template/`)
 
 - `template.html` + `render.py` + `logo.png`. Example data: `example-posts.json`.
