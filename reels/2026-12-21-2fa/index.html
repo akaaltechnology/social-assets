@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Brand";src:url("assets/fonts/LiberationSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Brand";src:url("assets/fonts/LiberationSans-Bold.ttf");font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F5F7FA}
+#root{position:relative;width:1080px;height:1920px;font-family:"Brand",Arial,sans-serif;color:#13294B;overflow:hidden}
+.bg{position:absolute;inset:0;background:radial-gradient(700px 600px at 900px 250px,rgba(6,172,209,.22),transparent 70%),radial-gradient(800px 700px at 100px 1700px,rgba(215,22,113,.14),transparent 70%),#F5F7FA}
+.wm{position:absolute;left:290px;top:1330px;width:500px;height:500px;opacity:.07}
+.bar{position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
+.logo{position:absolute;left:120px;top:300px;width:300px}
+.tag{position:absolute;right:192px;top:306px;background:#1783C6;color:#fff;font-weight:700;font-size:28px;letter-spacing:2px;padding:12px 24px;border-radius:40px}
+.tx{position:absolute;left:120px;top:440px;width:768px}
+.tx .in{font-size:78px;font-weight:700;line-height:1.1;letter-spacing:-1px}
+.tx span{background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tx b{display:inline-flex;width:84px;height:84px;border-radius:50%;background:#D93025;color:#fff;font-size:50px;align-items:center;justify-content:center;margin-right:18px;vertical-align:middle}
+.card{position:absolute;left:120px;top:800px;width:740px}
+.card .in{background:#fff;border-radius:30px;box-shadow:0 20px 50px rgba(19,41,75,.16);padding:30px 34px}
+.card h3{font-size:30px;color:#5F6368;font-weight:400;margin-bottom:18px}
+.row{display:flex;align-items:center;justify-content:space-between;padding:26px 20px;border-radius:18px;font-size:38px;font-weight:700}
+.row small{color:#5F6368;font-weight:400;font-size:30px}
+.sw{width:96px;height:54px;border-radius:30px;background:#BDC1C6;position:relative}
+.sw i{position:absolute;left:5px;top:5px;width:44px;height:44px;border-radius:50%;background:#fff;display:block}
+.ok{width:52px;height:52px;border-radius:50%;background:#188038;color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px}
+.ctabox{position:absolute;left:120px;top:800px;width:740px;text-align:center}
+.btn{display:inline-block;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671);color:#fff;font-weight:700;font-size:38px;padding:30px 40px;border-radius:60px;box-shadow:0 14px 34px rgba(215,22,113,.28)}
+.ph{font-size:52px;font-weight:700;margin-top:44px}
+.web{font-size:34px;color:#3D4654;margin-top:14px}
+.cap{position:absolute;left:120px;top:1205px;width:740px;text-align:center}
+.cap span{display:inline-block;background:#13294B;color:#fff;font-size:36px;font-weight:700;padding:12px 22px;border-radius:14px;line-height:1.25}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="41.6" data-width="1080" data-height="1920">
+<div id="bg" class="clip bg" data-start="0" data-duration="41.6" data-track-index="0"></div>
+<svg id="wm" class="clip wm" data-start="0" data-duration="41.6" data-track-index="0" data-layout-ignore viewBox="0 0 24 24" fill="none" stroke="#13294B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+<div id="bar" class="clip bar" data-start="0" data-duration="41.6" data-track-index="0"></div>
+<img id="logo" class="clip logo" src="assets/logo.png" data-start="0" data-duration="41.6" data-track-index="0"/>
+<div id="tag" class="clip tag" data-start="0" data-duration="41.6" data-track-index="0">CYBER SAFETY</div>
+<div id="t_hook" class="clip tx" data-start="0" data-duration="3.807" data-track-index="1"><div class="in">Leaving for the holidays?<br><span>Turn this on first.</span></div></div><div id="t_why" class="clip tx" data-start="3.807" data-duration="4.936" data-track-index="1"><div class="in">One stolen password<br>= <span>your email, opened</span></div></div><div id="t_fix" class="clip tx" data-start="8.743" data-duration="5.385" data-track-index="1"><div class="in"><span>2-step verification</span><br>locks them out</div></div><div id="t_s1" class="clip tx" data-start="14.128" data-duration="4.19" data-track-index="1"><div class="in"><b>1</b> Open your email's<br>security settings</div></div><div id="t_s2" class="clip tx" data-start="18.318" data-duration="3.273" data-track-index="1"><div class="in"><b>2</b> Turn on<br>2-step verification</div></div><div id="t_s3" class="clip tx" data-start="21.591" data-duration="5.32" data-track-index="1"><div class="in"><b>3</b> Use an <span>authenticator app</span>,<br>not texts</div></div><div id="t_s4" class="clip tx" data-start="26.911" data-duration="4.638" data-track-index="1"><div class="in"><b>4</b> Repeat for your<br>bank and Microsoft/Google</div></div><div id="t_cta" class="clip tx" data-start="31.549" data-duration="10.051" data-track-index="1"><div class="in">Set up for your<br><span>whole team?</span></div></div>
+<div id="card" class="clip card" data-start="0" data-duration="31.549" data-track-index="2"><div class="in">
+<h3>Account security</h3>
+<div class="row" id="r1"><span>Password</span><small>••••••••••</small></div>
+<div class="row" id="r2"><span>2-Step Verification</span><div class="sw" id="sw"><i id="knob"></i></div></div>
+<div class="row" id="r3"><span>Authenticator app</span><div class="ok" id="ok">✓</div></div>
+</div></div>
+<div id="ctab" class="clip ctabox" data-start="31.549" data-duration="10.051" data-track-index="2"><div class="in">
+<div class="btn">Book a free security check →</div>
+<div class="ph">+1 833 356 0911</div><div class="web">akaaltechnology.com</div></div></div>
+<div id="c0" class="clip cap" data-start="0.3" data-duration="1.908" data-track-index="3"><span>Leaving for the holidays? Turn</span></div><div id="c1" class="clip cap" data-start="2.208" data-duration="1.399" data-track-index="3"><span>this on before you go.</span></div><div id="c2" class="clip cap" data-start="3.957" data-duration="1.634" data-track-index="3"><span>One stolen password is all</span></div><div id="c3" class="clip cap" data-start="5.591" data-duration="1.382" data-track-index="3"><span>a scammer needs to get</span></div><div id="c4" class="clip cap" data-start="6.973" data-duration="1.571" data-track-index="3"><span>into your business email.</span></div><div id="c5" class="clip cap" data-start="8.893" data-duration="2.362" data-track-index="3"><span>Two-step verification stops that. Even</span></div><div id="c6" class="clip cap" data-start="11.255" data-duration="1.865" data-track-index="3"><span>with your password, they still</span></div><div id="c7" class="clip cap" data-start="13.12" data-duration="0.808" data-track-index="3"><span>can't get in.</span></div><div id="c8" class="clip cap" data-start="14.278" data-duration="1.788" data-track-index="3"><span>Step one. Open the security</span></div><div id="c9" class="clip cap" data-start="16.066" data-duration="2.052" data-track-index="3"><span>settings of your email account.</span></div><div id="c10" class="clip cap" data-start="18.468" data-duration="1.949" data-track-index="3"><span>Step two. Turn on two-step</span></div><div id="c11" class="clip cap" data-start="20.417" data-duration="0.974" data-track-index="3"><span>verification.</span></div><div id="c12" class="clip cap" data-start="21.741" data-duration="2.24" data-track-index="3"><span>Step three. Use an authenticator</span></div><div id="c13" class="clip cap" data-start="23.981" data-duration="1.96" data-track-index="3"><span>app instead of text messages</span></div><div id="c14" class="clip cap" data-start="25.942" data-duration="0.77" data-track-index="3"><span>if you can.</span></div><div id="c15" class="clip cap" data-start="27.061" data-duration="1.299" data-track-index="3"><span>Then do the same for</span></div><div id="c16" class="clip cap" data-start="28.36" data-duration="1.819" data-track-index="3"><span>your bank and your Microsoft</span></div><div id="c17" class="clip cap" data-start="30.18" data-duration="1.169" data-track-index="3"><span>or Google account.</span></div><div id="c18" class="clip cap" data-start="31.699" data-duration="1.263" data-track-index="3"><span>Want it set up for</span></div><div id="c19" class="clip cap" data-start="32.962" data-duration="1.895" data-track-index="3"><span>your whole team? Call Akaal</span></div><div id="c20" class="clip cap" data-start="34.857" data-duration="2.035" data-track-index="3"><span>Technology at one eight three</span></div><div id="c21" class="clip cap" data-start="36.892" data-duration="1.895" data-track-index="3"><span>three, three five six, zero</span></div><div id="c22" class="clip cap" data-start="38.787" data-duration="0.912" data-track-index="3"><span>nine one one.</span></div>
+<audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="41.6" data-track-index="4"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+gsap.set("#ok",{scale:0});
+tl.fromTo("#card .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.5,ease:"power3.out"},0.4);
+tl.to("#r1",{backgroundColor:"rgba(217,48,37,.12)",duration:0.3},3.957);
+tl.to("#r1",{backgroundColor:"rgba(217,48,37,0)",duration:0.3},8.893);
+tl.to("#r2",{backgroundColor:"rgba(6,172,209,.14)",duration:0.3},14.278);
+tl.to("#sw",{backgroundColor:"#188038",duration:0.25},18.868);
+tl.to("#knob",{x:42,duration:0.25,ease:"power2.out"},18.868);
+tl.to("#r2",{backgroundColor:"rgba(24,128,56,0)",duration:0.3},21.741);
+tl.to("#r3",{backgroundColor:"rgba(6,172,209,.14)",duration:0.3},21.741);
+tl.to("#ok",{scale:1,duration:0.35,ease:"back.out(2)"},22.541);
+tl.to("#card .in",{scale:1.04,duration:0.25,yoyo:true,repeat:1},27.061);
+tl.fromTo("#ctab .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.5,ease:"power3.out"},31.549);
+tl.to("#ctab .btn",{scale:1.06,duration:0.4,yoyo:true,repeat:3,ease:"sine.inOut"},32.749);
+tl.fromTo("#t_why .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},3.807);
+tl.fromTo("#t_fix .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},8.743);
+tl.fromTo("#t_s1 .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},14.128);
+tl.fromTo("#t_s2 .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},18.318);
+tl.fromTo("#t_s3 .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},21.591);
+tl.fromTo("#t_s4 .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},26.911);
+tl.fromTo("#t_cta .in",{y:50,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},31.549);
+window.__timelines["main"]=tl; tl.seek(0);
+</script></body></html>

@@ -1,0 +1,13 @@
+{"holiday-tech-checklist":{
+ "pillar":"work","tag":"BEFORE YOU CLOSE","kicker":"Holiday closing checklist",
+ "headline":"3 tech jobs to do <span>before you lock up</span>",
+ "cta":"Book a free holiday tech check",
+ "visual":{"type":"notifs","items":[
+  {"app":"Outlook","time":"4:52 PM","icon":"briefcase","color":"#1783C6","title":"Automatic replies are on","text":"\"We're closed for the holidays and back on Monday, Dec 29.\""},
+  {"app":"Google Business Profile","time":"4:55 PM","icon":"pin","color":"#905A99","title":"Holiday hours updated","text":"Customers see you're closed before they drive over"},
+  {"app":"Windows Update","time":"5:01 PM","icon":"shield","color":"#06ACD1","title":"Updates installed","text":"Restarted before the office closed"}]},
+ "points":[
+  {"icon":"briefcase","title":"Auto-reply on","text":"Say when you're back and who to call"},
+  {"icon":"pin","title":"Holiday hours","text":"Update Google before the day, not after"},
+  {"icon":"shield","title":"Update and restart","text":"Don't leave PCs waiting on updates"}]
+}}

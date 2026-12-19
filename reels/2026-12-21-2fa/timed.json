@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "say": "Leaving for the holidays? Turn this on before you go.",
+  "screen": "Leaving for the holidays?<br><span>Turn this on first.</span>",
+  "start": 0.3,
+  "dur": 3.307
+ },
+ {
+  "id": "why",
+  "say": "One stolen password is all a scammer needs to get into your business email.",
+  "screen": "One stolen password<br>= <span>your email, opened</span>",
+  "start": 3.957,
+  "dur": 4.587
+ },
+ {
+  "id": "fix",
+  "say": "Two-step verification stops that. Even with your password, they still can't get in.",
+  "screen": "<span>2-step verification</span><br>locks them out",
+  "start": 8.893,
+  "dur": 5.035
+ },
+ {
+  "id": "s1",
+  "say": "Step one. Open the security settings of your email account.",
+  "screen": "<b>1</b> Open your email's<br>security settings",
+  "start": 14.278,
+  "dur": 3.84
+ },
+ {
+  "id": "s2",
+  "say": "Step two. Turn on two-step verification.",
+  "screen": "<b>2</b> Turn on<br>2-step verification",
+  "start": 18.468,
+  "dur": 2.923
+ },
+ {
+  "id": "s3",
+  "say": "Step three. Use an authenticator app instead of text messages if you can.",
+  "screen": "<b>3</b> Use an <span>authenticator app</span>,<br>not texts",
+  "start": 21.741,
+  "dur": 4.971
+ },
+ {
+  "id": "s4",
+  "say": "Then do the same for your bank and your Microsoft or Google account.",
+  "screen": "<b>4</b> Repeat for your<br>bank and Microsoft/Google",
+  "start": 27.061,
+  "dur": 4.288
+ },
+ {
+  "id": "cta",
+  "say": "Want it set up for your whole team? Call Akaal Technology at one eight three three, three five six, zero nine one one.",
+  "screen": "Set up for your<br><span>whole team?</span>",
+  "start": 31.699,
+  "dur": 8.0
+ }
+]
