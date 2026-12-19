@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/><script src="assets/gsap.min.js"></script><style>@font-face{font-family:"Brand";src:url("assets/fonts/LiberationSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Brand";src:url("assets/fonts/LiberationSans-Bold.ttf");font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1A33}
+#root{position:relative;width:1080px;height:1920px;font-family:"Brand",Arial,sans-serif;color:#fff;overflow:hidden}
+.bg{position:absolute;inset:0;background:radial-gradient(700px 600px at 900px 300px,rgba(6,172,209,.30),transparent 70%),radial-gradient(800px 700px at 100px 1600px,rgba(215,22,113,.28),transparent 70%),#0B1A33}
+.bar{position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
+.logo{position:absolute;left:120px;top:296px;width:290px;background:#fff;border-radius:14px;padding:8px 14px}
+.scene{position:absolute;left:120px;top:400px;width:768px}
+.big{font-size:80px;font-weight:700;line-height:1.08;letter-spacing:-1px;margin-bottom:40px}
+.grad{background:linear-gradient(90deg,#06ACD1,#B57BC0,#FF4FA0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.login{position:relative;width:660px;background:#fff;color:#202124;border-radius:30px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.lt{font-size:36px;font-weight:700;margin-bottom:20px}
+.field{border:2px solid #DADCE0;border-radius:14px;padding:14px 20px;font-size:28px;margin-bottom:16px}
+.fl{display:block;font-size:28px;color:#5F6368}.dots{display:inline-block;letter-spacing:4px}
+.lbtn{background:#1A73E8;color:#fff;text-align:center;font-weight:700;font-size:32px;padding:18px;border-radius:14px}
+.stamp{position:absolute;left:90px;top:150px;font-size:66px;font-weight:700;padding:14px 28px;border:8px solid;border-radius:16px;background:rgba(255,255,255,.92)}
+.stamp.red{color:#D93025;border-color:#D93025}.stamp.green{color:#188038;border-color:#188038;top:20px;left:200px;font-size:60px}
+.pill{display:inline-block;background:#D93025;color:#fff;font-weight:700;font-size:30px;letter-spacing:2px;padding:12px 24px;border-radius:40px}
+.ttl{font-size:76px;font-weight:700;margin:18px 0 24px}
+.pipe{margin-bottom:10px}.pl{font-size:30px;color:#B9C4D6;margin:6px 0 26px}.pl.c{margin:10px 0 18px}
+.rowc{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.15);border-radius:18px;padding:22px 26px;font-size:36px;font-weight:700;width:660px}
+.rowc.l{width:auto;background:#F1F3F4;color:#202124;border:none}
+.off{color:#fff;background:#D93025;padding:8px 18px;border-radius:12px;font-size:32px}
+.money{margin-top:22px}.money span{font-size:120px;font-weight:700;color:#FF5A4E;line-height:1}.money small{display:block;font-size:34px;color:#D0D7E2;margin-top:6px}
+.src{font-size:28px;color:#8FA0BA;margin-top:14px;width:660px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;width:660px}
+.rx{height:62px;border-radius:18px;background:rgba(255,255,255,.12);color:#9FB0C8;font-size:44px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.inbox{display:flex;gap:26px;align-items:center;background:#fff;color:#202124;border-radius:26px;padding:30px;width:660px;font-size:36px}
+.ib{width:100px;height:100px;border-radius:22px;background:#1783C6;color:#fff;font-size:60px;display:flex;align-items:center;justify-content:center}
+.offt{color:#D93025;font-weight:700}
+.sw{width:100px;height:56px;border-radius:30px;background:#BDC1C6;position:relative}.sw i{position:absolute;left:5px;top:5px;width:46px;height:46px;border-radius:50%;background:#fff;display:block}
+.login.ok{padding-top:130px}.note{font-size:32px;margin-top:22px;color:#3D4654;font-weight:700}
+.btn{display:inline-block;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671);font-weight:700;font-size:42px;padding:32px 44px;border-radius:60px;box-shadow:0 14px 40px rgba(215,22,113,.4)}
+.ph{font-size:64px;font-weight:700;margin-top:50px}.web{font-size:36px;color:#B9C4D6;margin-top:12px}
+.cap{position:absolute;left:120px;top:1180px;width:660px;text-align:center}
+.cap span{display:inline-block;background:#FFD23F;color:#0B1A33;font-size:42px;font-weight:700;padding:10px 22px;border-radius:12px}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="45.2" data-width="1080" data-height="1920">
+<div id="bg" class="clip bg" data-start="0" data-duration="45.2" data-track-index="0"></div>
+<div id="bar" class="clip bar" data-start="0" data-duration="45.2" data-track-index="0"></div>
+<img id="logo" class="clip logo" src="assets/logo.png" data-start="0" data-duration="45.2" data-track-index="0"/>
+<div id="s_hook" class="clip scene" data-start="0" data-duration="2.191" data-track-index="1"><div class="in"><div class="big">One password.<br><span class="grad">That's all it took.</span></div>
+<div class="login" id="login"><div class="lt">Sign in</div><div class="field"><span class="fl">Email</span>office@yourbusiness.com</div>
+<div class="field"><span class="fl">Password</span><span class="dots" id="dots">●●●●●●●●●●●</span></div><div class="lbtn">Sign in</div>
+<div class="stamp red" id="stamp1" data-layout-allow-overlap>ACCESS GRANTED</div></div></div></div><div id="s_col" class="clip scene" data-start="2.191" data-duration="14.286" data-track-index="1"><div class="in"><div class="pill">REAL INCIDENT · MAY 2021</div><div class="ttl">Colonial Pipeline</div>
+<div class="pipe"><svg viewBox="0 0 740 120" width="660" height="120"><rect x="0" y="40" width="740" height="40" rx="20" fill="#1E3A63"/><line id="flow" x1="20" y1="60" x2="720" y2="60" stroke="#06ACD1" stroke-width="14" stroke-linecap="round" stroke-dasharray="40 30"/></svg><div class="pl">US fuel pipeline</div></div>
+<div class="rowc"><span>Old VPN login</span><b class="off">2-step: OFF</b></div>
+<div class="money" id="m1"><span id="n1">$0.0M</span><small>ransom paid · pipeline shut down</small></div>
+<div class="src">Source: Colonial Pipeline CEO testimony, US Senate, June 2021</div></div></div><div id="s_chc" class="clip scene" data-start="16.477" data-duration="12.045" data-track-index="1"><div class="in"><div class="pill">REAL INCIDENT · FEB 2024</div><div class="ttl">Change Healthcare</div>
+<div class="grid"><div class="rx" id="rx0">+</div><div class="rx" id="rx1">+</div><div class="rx" id="rx2">+</div><div class="rx" id="rx3">+</div><div class="rx" id="rx4">+</div><div class="rx" id="rx5">+</div><div class="rx" id="rx6">+</div><div class="rx" id="rx7">+</div><div class="rx" id="rx8">+</div><div class="rx" id="rx9">+</div><div class="rx" id="rx10">+</div><div class="rx" id="rx11">+</div></div><div class="pl c">Pharmacies across the US hit</div>
+<div class="rowc"><span>Remote access login</span><b class="off">2-step: OFF</b></div>
+<div class="money" id="m2" style="margin-top:14px"><span id="n2">$0M</span><small>ransom paid</small></div>
+<div class="src">Source: UnitedHealth CEO testimony, US Congress, May 2024</div></div></div><div id="s_you" class="clip scene" data-start="28.522" data-duration="2.759" data-track-index="1"><div class="in"><div class="big">Your business email<br><span class="grad">works the same&nbsp;way.</span></div>
+<div class="inbox" id="inbox"><div class="ib">✉</div><div><b>office@yourbusiness.com</b><br><span class="offt">Password only</span></div></div></div></div><div id="s_fix" class="clip scene" data-start="31.281" data-duration="4.764" data-track-index="1"><div class="in"><div class="big">Turn on<br><span class="grad">2-step verification.</span></div>
+<div class="login ok"><div class="rowc l"><span>2-Step Verification</span><div class="sw" id="sw"><i id="knob"></i></div></div>
+<div class="stamp green" id="stamp2" data-layout-allow-overlap>BLOCKED ✓</div><div class="note">Stolen password? They still can't get in.</div></div></div></div><div id="s_cta" class="clip scene" data-start="36.045" data-duration="9.155" data-track-index="1"><div class="in"><div class="big">Set up for your<br><span class="grad">whole team?</span></div>
+<div class="btn" id="btn">Book a free security check →</div><div class="ph">+1 833 356 0911</div><div class="web">akaaltechnology.com</div></div></div>
+<div id="c0" class="clip cap" data-start="0.15" data-duration="1.456" data-track-index="3"><span>One password. That's all</span></div><div id="c1" class="clip cap" data-start="1.606" data-duration="0.485" data-track-index="3"><span>it took.</span></div><div id="c2" class="clip cap" data-start="2.311" data-duration="1.692" data-track-index="3"><span>In 2021, hackers used</span></div><div id="c3" class="clip cap" data-start="4.003" data-duration="1.773" data-track-index="3"><span>one leaked password to</span></div><div id="c4" class="clip cap" data-start="5.776" data-duration="2.176" data-track-index="3"><span>get into Colonial Pipeline.</span></div><div id="c5" class="clip cap" data-start="7.952" data-duration="1.451" data-track-index="3"><span>The account had no</span></div><div id="c6" class="clip cap" data-start="9.403" data-duration="1.612" data-track-index="3"><span>2-step verification.</span></div><div id="c7" class="clip cap" data-start="11.235" data-duration="1.442" data-track-index="3"><span>The pipeline shut down,</span></div><div id="c8" class="clip cap" data-start="12.677" data-duration="1.254" data-track-index="3"><span>and the company paid</span></div><div id="c9" class="clip cap" data-start="13.931" data-duration="1.066" data-track-index="3"><span>a four point four</span></div><div id="c10" class="clip cap" data-start="14.997" data-duration="1.379" data-track-index="3"><span>million dollar ransom.</span></div><div id="c11" class="clip cap" data-start="16.597" data-duration="1.422" data-track-index="3"><span>In 2024, the same</span></div><div id="c12" class="clip cap" data-start="18.019" data-duration="2.509" data-track-index="3"><span>mistake hit Change Healthcare.</span></div><div id="c13" class="clip cap" data-start="20.528" data-duration="1.589" data-track-index="3"><span>A stolen login, and</span></div><div id="c14" class="clip cap" data-start="22.118" data-duration="0.836" data-track-index="3"><span>no 2-step.</span></div><div id="c15" class="clip cap" data-start="23.174" data-duration="1.615" data-track-index="3"><span>Pharmacies across the US</span></div><div id="c16" class="clip cap" data-start="24.789" data-duration="1.817" data-track-index="3"><span>were disrupted. The ransom?</span></div><div id="c17" class="clip cap" data-start="26.605" data-duration="1.817" data-track-index="3"><span>Twenty two million dollars.</span></div><div id="c18" class="clip cap" data-start="28.642" data-duration="1.443" data-track-index="3"><span>Your business email works</span></div><div id="c19" class="clip cap" data-start="30.085" data-duration="1.096" data-track-index="3"><span>the exact same way.</span></div><div id="c20" class="clip cap" data-start="31.401" data-duration="1.818" data-track-index="3"><span>Turn on 2-step verification.</span></div><div id="c21" class="clip cap" data-start="33.219" data-duration="1.558" data-track-index="3"><span>Even with your password,</span></div><div id="c22" class="clip cap" data-start="34.777" data-duration="1.168" data-track-index="3"><span>they can't get in.</span></div><div id="c23" class="clip cap" data-start="36.165" data-duration="0.959" data-track-index="3"><span>Need it set up</span></div><div id="c24" class="clip cap" data-start="37.124" data-duration="1.301" data-track-index="3"><span>for your team? Call</span></div><div id="c25" class="clip cap" data-start="38.424" data-duration="1.849" data-track-index="3"><span>Akaal Technology. One eight</span></div><div id="c26" class="clip cap" data-start="40.273" data-duration="1.575" data-track-index="3"><span>three three, three five</span></div><div id="c27" class="clip cap" data-start="41.848" data-duration="1.232" data-track-index="3"><span>six, zero nine one</span></div><div id="c28" class="clip cap" data-start="43.08" data-duration="0.274" data-track-index="3"><span>one.</span></div>
+<audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="45.2" data-track-index="4"></audio>
+</div><script>
+const tl=gsap.timeline({paused:true});
+gsap.set(["#stamp1","#stamp2"],{scale:0,opacity:0});
+tl.fromTo("#s_hook .big",{y:40,opacity:0},{y:0,opacity:1,duration:0.3},0.05);
+tl.fromTo("#dots",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.7,ease:"steps(11)"},0.3);
+tl.to("#stamp1",{scale:1,opacity:1,rotation:-8,duration:0.25,ease:"back.out(3)"},1.15);
+tl.to("#login",{x:-14,duration:0.05,yoyo:true,repeat:5},1.2);
+tl.fromTo("#s_col .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.35},2.191);
+tl.to("#flow",{strokeDashoffset:-280,duration:8.92,ease:"none"},2.191);
+tl.to("#flow",{stroke:"#D93025",duration:0.3},11.235);
+tl.fromTo("#m1",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"back.out(2)"},11.235);
+tl.to({v:0},{v:4.4,duration:1.6,ease:"power2.out",onUpdate(){document.getElementById("n1").textContent="$"+this.targets()[0].v.toFixed(1)+"M"}},11.235);
+tl.fromTo("#s_chc .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.35},16.477);
+tl.to(".rx",{backgroundColor:"#D93025",color:"#fff",duration:0.2,stagger:0.18},19.097);
+tl.fromTo("#m2",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"back.out(2)"},25.374);
+tl.to({v:0},{v:22,duration:1.4,ease:"power2.out",onUpdate(){document.getElementById("n2").textContent="$"+Math.round(this.targets()[0].v)+"M"}},25.374);
+tl.fromTo("#s_you .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.3},28.522);
+tl.to("#inbox",{x:12,duration:0.06,yoyo:true,repeat:7},29.442);
+tl.fromTo("#s_fix .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.3},31.281);
+tl.to("#sw",{backgroundColor:"#188038",duration:0.2},32.601);
+tl.to("#knob",{x:44,duration:0.2},32.601);
+tl.to("#stamp2",{scale:1,opacity:1,rotation:-6,duration:0.25,ease:"back.out(3)"},33.401);
+tl.fromTo("#s_cta .in",{y:60,opacity:0},{y:0,opacity:1,duration:0.35},36.045);
+tl.to("#btn",{scale:1.07,duration:0.45,yoyo:true,repeat:5,ease:"sine.inOut"},37.165);
+window.__timelines["main"]=tl; tl.seek(0);</script></body></html>

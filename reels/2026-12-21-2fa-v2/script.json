@@ -1,0 +1,10 @@
+[
+ {"id":"hook","say":"One password. That's all it took."},
+ {"id":"col1","say":"In 2021, hackers used one leaked password to get into Colonial Pipeline. The account had no two-step verification."},
+ {"id":"col2","say":"The pipeline shut down, and the company paid a four point four million dollar ransom."},
+ {"id":"chc1","say":"In 2024, the same mistake hit Change Healthcare. A stolen login, and no two-step."},
+ {"id":"chc2","say":"Pharmacies across the US were disrupted. The ransom? Twenty two million dollars."},
+ {"id":"you","say":"Your business email works the exact same way."},
+ {"id":"fix","say":"Turn on two-step verification. Even with your password, they can't get in."},
+ {"id":"cta","say":"Need it set up for your team? Call Akaal Technology. One eight three three, three five six, zero nine one one."}
+]
