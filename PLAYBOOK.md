@@ -34,6 +34,8 @@ Shorts and Reels: our own voiceover and graphics. Never repost clips from podcas
 - Render: `python3 template/render.py posts.json out/` makes two files per post: `<name>.jpg` (1080 x 1350 feed post) and `<name>-story.jpg` (1080 x 1920 Story, content kept clear of the top 230 px and bottom 330 px).
 - Fixed layout: small logo top left, coloured topic tag top right, kicker + headline, a large picture panel with a realistic example (mockups: `email`, `notifs`, `sms` text message, `gprofile` Google Business Profile card; add new types as needed), three points with icons, a call-to-action button, navy footer with website and phone.
 - Every post needs a realistic example picture and a call-to-action button. Do not repeat the same message twice on one graphic.
+- Call to action: the graphic's button is not clickable (Facebook and Instagram allow clickable buttons only on ads and profiles). Button text always asks for contact ("Book a free website check", "Call for a free security check"), never "save" or "share". The caption repeats it: "Call +1 833 356 0911 or tap Call on our profile." Story captions start with "STORY:".
+- Profile buttons (owner sets once): Facebook Page "Call now" action button with +1 833 356 0911; Instagram contact options (phone, email) shown; LinkedIn page "Contact us" button to akaaltechnology.com.
 - Topic tags: `cyber`, `news`, `web`, `ai`, `work`, `community`.
 
 ## Publishing flow
