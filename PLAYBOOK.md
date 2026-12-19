@@ -67,3 +67,4 @@ Hooks that work: quote the scam on screen; big hack, small-business lesson; POV 
 - 2026-12-18: Welcome post published on Facebook, Instagram and LinkedIn.
 - 2026-12-18: Welcome Story published on Instagram and Facebook.
 - 2026-12-19 and 2026-12-20: delivery text scam and Google profile check posts saved as drafts (Facebook, Instagram, LinkedIn, plus Stories).
+- 2026-12-21: holiday closing checklist post (dark theme) scheduled 6:00 am Pacific on Facebook, Instagram, LinkedIn plus 2 Stories; 2-step verification Reel v2 (real incidents) scheduled 6:00 pm on Instagram, Facebook, YouTube Shorts.
