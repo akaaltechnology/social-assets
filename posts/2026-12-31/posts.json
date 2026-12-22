@@ -1,0 +1,37 @@
+{
+ "office-tech-bingo": {
+  "pillar": "community",
+  "theme": "dark",
+  "tag": "JUST FOR FUN",
+  "tall": true,
+  "kicker": "The 2026 edition",
+  "headline": "Office tech <span>bingo</span>",
+  "visual": {
+   "type": "bingo",
+   "marked": [
+    4,
+    5,
+    6
+   ],
+   "cells": [
+    "Turned it off and on again",
+    "\"You're on mute\"",
+    "Password on a sticky note",
+    "47 tabs open",
+    "Clicked \"Remind me later\"",
+    "Printer chose violence",
+    "Nobody knows the Wi-Fi password",
+    "Update began mid-meeting",
+    "Final_v7_<br>FINAL<br>.docx",
+    "Replied all by accident",
+    "\"Is the internet down?\"",
+    "Charger went missing",
+    "Meeting could've been an email",
+    "Locked out on a Monday",
+    "Blamed the cloud",
+    "Called IT during dinner"
+   ]
+  },
+  "cta": "4 in a row? Call us in January"
+ }
+}

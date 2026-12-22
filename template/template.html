@@ -13,11 +13,12 @@ h1{font-size:72px;line-height:1.05;font-weight:bold;color:#13294B;letter-spacing
 h1 span{background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);-webkit-background-clip:text;background-clip:text;color:transparent}
 .visual{position:absolute;left:72px;right:72px;top:var(--vtop);height:520px;border-radius:32px;background:linear-gradient(135deg,#E6F6FA,#EEE7F2 60%,#FBE6F0);overflow:hidden;display:flex;align-items:center;justify-content:center}
 .points{position:absolute;left:72px;right:72px;bottom:236px;display:flex;gap:22px}
-.pt{flex:1;display:flex;gap:16px;align-items:flex-start}
+.pt{flex:1;display:grid;grid-template-columns:58px 1fr;column-gap:14px;row-gap:10px;align-items:center;align-content:start}
+.pt>div:last-child{display:contents}.pt p{grid-column:1/3}
 .ic{flex:none;width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:28px}
 .ic svg{width:30px;height:30px}
-.pt b{display:block;font-size:26px;color:#13294B;line-height:1.15}
-.pt p{font-size:21px;margin-top:5px;line-height:1.25}
+.pt b{display:block;font-size:28px;color:#13294B;line-height:1.1}
+.pt p{font-size:28px;line-height:1.22}
 .foot{position:absolute;left:0;right:0;bottom:0;height:100px;background:#13294B;color:#fff;display:flex;align-items:center;justify-content:center;padding:0 72px}
 .foot:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#06ACD1,#1783C6,#905A99,#D71671)}
 .ctarow{position:absolute;left:72px;right:72px;bottom:134px;display:flex;justify-content:center}.cta{display:flex;align-items:center;gap:14px;font-size:30px;font-weight:bold;color:#fff;padding:20px 44px;border-radius:999px;background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);box-shadow:0 6px 18px rgba(0,0,0,.25)}.cta svg{width:28px;height:28px}
@@ -68,6 +69,29 @@ h1 span{background:linear-gradient(90deg,#06ACD1,#905A99,#D71671);-webkit-backgr
 .gphotos{display:flex;gap:12px;margin-top:20px}
 .gphotos div{flex:1;height:96px;border-radius:14px}
 
+/* booking switches mockup (Google Business Profile) */
+.bk{width:800px;background:#fff;color:#202124;border-radius:28px;box-shadow:0 18px 46px rgba(19,41,75,.2);padding:28px 34px}
+.bk .bt{font-size:34px;font-weight:bold;margin-bottom:14px}
+.bk .br{display:flex;justify-content:space-between;align-items:center;border-top:2px solid #E8EAED;padding:20px 0}
+.bk .br b{font-size:30px}.bk .br small{display:block;font-size:28px;color:#5F6368;margin-top:2px}
+.sw{flex:none;width:96px;height:54px;border-radius:30px;background:#BDC1C6;position:relative}.sw i{position:absolute;left:5px;top:5px;width:44px;height:44px;border-radius:50%;background:#fff}
+.sw.on{background:#188038}.sw.on i{left:47px}
+.bk .bs{font-size:28px;color:#5F6368;border-top:2px solid #E8EAED;padding-top:16px}
+/* bingo card: takes the space of the three points as well */
+.bingo{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:900px}
+.bingo div{height:166px;background:#fff;color:#13294B;border-radius:18px;font-size:29px;line-height:1.14;font-weight:bold;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;position:relative}
+.bingo .x{background:#FCE4EF;box-shadow:inset 0 0 0 7px #D71671}.bingo .x:after{content:'✓';position:absolute;right:-10px;top:-12px;width:46px;height:46px;border-radius:50%;background:#D71671;color:#fff;font-size:30px;line-height:46px}
+body.tall .visual{height:760px;background:none!important;border:none!important}body.tall .points{display:none}
+body.story.tall .visual{height:800px}
+/* AI prompt mockup */
+.pr{width:840px;background:#fff;color:#202124;border-radius:28px;box-shadow:0 18px 46px rgba(19,41,75,.2);padding:26px 34px 30px}
+.pr .ph{display:flex;justify-content:space-between;font-size:28px;color:#5F6368;margin-bottom:14px;font-weight:bold}
+.pr .pt2{font-size:30px;line-height:1.36}.pr em{font-style:normal;background:#FFD23F;border-radius:6px;padding:0 8px;font-weight:bold}
+/* single message mockup, for real-or-scam posts */
+.msg{width:800px;background:#fff;color:#202124;border-radius:28px;box-shadow:0 18px 46px rgba(0,0,0,.3);padding:30px 36px}
+.msg .mh{display:flex;justify-content:space-between;font-size:28px;color:#5F6368}.msg .mb{font-size:36px;line-height:1.35;margin-top:12px;font-weight:bold}
+.msg .mn{font-size:30px;margin-top:20px;padding-top:18px;border-top:2px solid #E8EAED;color:#D93025;font-weight:bold}
+
 /* dark theme (matches the Reels): POST.theme = "dark" */
 body.dark{background:radial-gradient(700px 600px at 950px 120px,rgba(6,172,209,.30),transparent 70%),radial-gradient(800px 700px at 80px 1250px,rgba(215,22,113,.26),transparent 70%),#0B1A33;color:#C9D3E3}
 body.dark .glow{display:none}
@@ -79,7 +103,7 @@ body.dark .pt b{color:#fff}
 body.dark .foot{background:#071226}
 body.dark.story .foot .r{color:#fff}
 body.dark.story:after{background:linear-gradient(180deg,rgba(7,18,38,0),#071226 70%)}
-body.dark .tag{background:#D93025}
+body.dark .tag{background:var(--c)}body.dark.cyber .tag{background:#D93025}
 /* story format 1080x1920: content stacked in normal flow, clear of the top ~230px and bottom ~330px where Instagram shows its own buttons */
 body.story{height:1920px}
 body.story .top{padding-top:230px}
@@ -129,6 +153,10 @@ const PILLARS={
 };
 const svg=(n,col)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[n]}</svg>`;
 const MOCK={
+ booking:d=>`<div class="bk"><div class="bt">${d.title}</div>${d.rows.map(r=>`<div class="br"><div><b>${r[0]}</b><small>${r[1]}</small></div><div class="sw ${r[2]?'on':''}"><i></i></div></div>`).join('')}<div class="bs">${d.note}</div></div>`,
+ bingo:d=>`<div class="bingo">${d.cells.map((c,i)=>`<div class="${(d.marked||[]).includes(i)?'x':''}">${c}</div>`).join('')}</div>`,
+ prompt:d=>`<div class="pr"><div class="ph"><span>${d.label}</span><span>${d.hint}</span></div><div class="pt2">${d.text}</div></div>`,
+ message:d=>`<div class="msg"><div class="mh"><span>${d.app}</span><span>${d.time}</span></div><div class="mb">${d.text}</div><div class="mn">${d.note}</div></div>`,
  sms:d=>`<div class="phone"><div class="phead"><div class="pav">?</div><b><span class="hl" id="m2">${d.from}</span></b><small>Text Message</small></div>
   <div class="pbody"><div class="ptime">${d.time}</div><div class="bub">${d.text}</div></div>
   ${(d.marks||[]).map(m=>`<div class="mark" style="left:${m[1]}px;top:${m[2]}px">${m[0]}</div>`).join('')}</div>`,
@@ -149,6 +177,7 @@ const MOCK={
 const P=window.POST, pl=PILLARS[P.pillar];
 if(window.FORMAT==='story')document.body.classList.add('story');
 if(window.POST&&window.POST.theme==='dark')document.body.classList.add('dark');
+document.body.classList.add(P.pillar);if(P.tall)document.body.classList.add('tall');
 document.body.style.setProperty('--c',pl.c);document.body.style.setProperty('--tint',pl.tint);
 document.getElementById('tag').innerHTML=svg(pl.icon,'#fff')+(P.tag||pl.label);
 document.getElementById('kicker').textContent=P.kicker||'';
@@ -156,7 +185,7 @@ document.getElementById('h1').innerHTML=P.headline;
 document.getElementById('cta').textContent=P.cta||'Book a free website check';
 document.getElementById('visual').innerHTML=MOCK[P.visual.type](P.visual);
 const cols=['#06ACD1','#905A99','#D71671'];
-document.getElementById('points').innerHTML=P.points.map((p,i)=>`<div class="pt"><div class="ic" style="background:${p.red?'#D93025':cols[i%3]}">${p.icon?svg(p.icon,'#fff'):(i+1)}</div><div><b>${p.title}</b><p>${p.text}</p></div></div>`).join('');
+document.getElementById('points').innerHTML=(P.points||[]).map((p,i)=>`<div class="pt"><div class="ic" style="background:${p.red?'#D93025':cols[i%3]}">${p.icon?svg(p.icon,'#fff'):(i+1)}</div><div><b>${p.title}</b><p>${p.text}</p></div></div>`).join('');
 // place headline-dependent visual top
 const hb=document.querySelector('.head').getBoundingClientRect();
 document.body.style.setProperty('--vtop',(hb.bottom+40)+'px');

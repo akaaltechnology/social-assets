@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "quiz",
+  "kicker": "REAL OR SCAM?",
+  "title": "5 messages. How many do <span class='grad'>you get right?</span>",
+  "msg": {
+   "n": 1,
+   "app": "Text message",
+   "time": "8:02 AM",
+   "text": "GOOGLE BUSINESS: Your listing will be removed in 24 hours. Reply YES to verify."
+  }
+ },
+ {
+  "kind": "quiz",
+  "answer": {
+   "n": 1,
+   "word": "SCAM",
+   "color": "#D93025",
+   "why": "The 24-hour threat is the giveaway. Don't reply. Open your Google Business Profile yourself and look for a notice there."
+  },
+  "msg": {
+   "n": 2,
+   "app": "Text message",
+   "time": "11:47 PM",
+   "text": "482913 is your Microsoft account verification code.",
+   "note": "You're on the couch. You didn't sign in to anything."
+  }
+ },
+ {
+  "kind": "quiz",
+  "answer": {
+   "n": 2,
+   "word": "REAL",
+   "color": "#188038",
+   "why": "That's the scary part. The code is real, so someone may already have your password. Change it now, and never read the code to anyone."
+  },
+  "msg": {
+   "n": 3,
+   "app": "Email: Domain Services",
+   "time": "9:15 AM",
+   "text": "FINAL NOTICE: your domain expires soon. Pay $289.00 today to keep your website online.",
+   "note": "You've never heard of this company."
+  }
+ },
+ {
+  "kind": "quiz",
+  "answer": {
+   "n": 3,
+   "word": "SCAM",
+   "color": "#D93025",
+   "why": "It's dressed up like a bill. Renew only with the company you bought your domain from. Not sure who that is? Find out this week."
+  },
+  "msg": {
+   "n": 4,
+   "app": "Text from \"your boss\"",
+   "time": "2:30 PM",
+   "text": "In a meeting, can't talk. Need 5 gift cards for clients. Send me photos of the codes.",
+   "note": "The number isn't in your contacts."
+  }
+ },
+ {
+  "kind": "quiz",
+  "answer": {
+   "n": 4,
+   "word": "SCAM",
+   "color": "#D93025",
+   "why": "Can't talk, hurry up, gift cards. That's the whole trick. Call your boss on the number you already have."
+  },
+  "msg": {
+   "n": 5,
+   "app": "Text from \"your bank\"",
+   "time": "5:21 PM",
+   "text": "Fraud alert: did you spend $212.40 today? Reply YES or NO."
+  }
+ },
+ {
+  "kind": "quiz",
+  "answer": {
+   "n": 5,
+   "word": "COULD BE EITHER",
+   "color": "#B06000",
+   "why": "Banks do send these, and scammers copy them. Don't use the text at all. Call the number on the back of your card."
+  },
+  "score": {
+   "title": "So, how did you do?",
+   "rows": [
+    "<b>5 out of 5:</b> you're the office scam detector now.",
+    "<b>3 or 4:</b> pretty good. Number 2 gets a lot of us thinking.",
+    "<b>0 to 2:</b> let's talk before the scammers do."
+   ]
+  }
+ },
+ {
+  "kind": "cta",
+  "title": "Want your team <span class='grad'>scam-ready?</span>",
+  "sub": "We'll look at your email, passwords and sign-in settings, and tell you in plain English what to fix first.",
+  "button": "Book a free security check",
+  "follow": "Comment your score out of 5. Follow @akaaltechnology for more."
+ }
+]

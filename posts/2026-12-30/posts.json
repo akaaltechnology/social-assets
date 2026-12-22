@@ -1,0 +1,49 @@
+{
+ "google-booking-switch": {
+  "pillar": "web",
+  "theme": "dark",
+  "tag": "GET FOUND",
+  "kicker": "New Google profile setting",
+  "headline": "Who's taking <span>your bookings</span> on Google?",
+  "visual": {
+   "type": "booking",
+   "title": "Booking",
+   "rows": [
+    [
+     "Your own website",
+     "The link you added",
+     true
+    ],
+    [
+     "Booking app you use",
+     "Added by the provider",
+     true
+    ],
+    [
+     "Booking app you left",
+     "Added by the provider",
+     false
+    ]
+   ],
+   "note": "Example. Source: Google Small Business, Dec 2026"
+  },
+  "points": [
+   {
+    "title": "Open Booking",
+    "text": "In your Google Business Profile",
+    "icon": "pin"
+   },
+   {
+    "title": "Switch off",
+    "text": "Any booking app you don't use",
+    "icon": "shield"
+   },
+   {
+    "title": "Test yours",
+    "text": "Book yourself in, start to end",
+    "icon": "search"
+   }
+  ],
+  "cta": "Get a free Google profile check"
+ }
+}

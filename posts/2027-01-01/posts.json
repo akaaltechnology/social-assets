@@ -1,0 +1,33 @@
+{
+ "ai-first-week-prompt": {
+  "pillar": "ai",
+  "theme": "dark",
+  "tag": "AI & TOOLS",
+  "kicker": "Happy New Year",
+  "headline": "Let AI plan your <span>first week back</span>",
+  "visual": {
+   "type": "prompt",
+   "label": "Copy this prompt",
+   "hint": "ChatGPT, Claude, Gemini",
+   "text": "I run a <em>type of business</em> with <em>number</em> staff. Ask me 5 questions, one at a time, about what wasted my time in 2026. Then give me a 5-day plan for my first week back: one small fix a day, 30 minutes each. Tell me which ones need a professional."
+  },
+  "points": [
+   {
+    "title": "Fill the blanks",
+    "text": "Swap in your own details",
+    "icon": "chip"
+   },
+   {
+    "title": "Keep secrets",
+    "text": "No client names or passwords",
+    "icon": "shield"
+   },
+   {
+    "title": "Check it",
+    "text": "AI gets things wrong too",
+    "icon": "search"
+   }
+  ],
+  "cta": "Book a free 2027 tech plan call"
+ }
+}

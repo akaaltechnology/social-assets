@@ -1,0 +1,65 @@
+{
+ "total": 39.01,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "One phone call. A hundred and four thousand dollars, gone in two hours.",
+   "start": 0.55,
+   "end": 4.394
+  },
+  {
+   "id": "bank",
+   "say": "The caller said they were from her bank's fraud department.",
+   "start": 4.634,
+   "end": 7.093
+  },
+  {
+   "id": "match",
+   "say": "She checked the number. It matched the one online.",
+   "start": 7.333,
+   "end": 9.718
+  },
+  {
+   "id": "word",
+   "say": "So she gave them her secret word. That's how they got in.",
+   "start": 9.958,
+   "end": 12.799
+  },
+  {
+   "id": "src",
+   "say": "It happened to a business owner in Halifax. CBC News reported it in December.",
+   "start": 13.039,
+   "end": 17.703
+  },
+  {
+   "id": "fake",
+   "say": "Here's the trick. Caller ID can be faked.",
+   "start": 17.943,
+   "end": 20.21
+  },
+  {
+   "id": "hang",
+   "say": "So if your bank calls you, hang up.",
+   "start": 20.45,
+   "end": 22.097
+  },
+  {
+   "id": "wait",
+   "say": "Wait ten minutes, or grab another phone. Then call the number on the back of your card.",
+   "start": 22.337,
+   "end": 26.886
+  },
+  {
+   "id": "never",
+   "say": "And never say a password, a code or a secret word on a call you didn't start.",
+   "start": 27.126,
+   "end": 31.329
+  },
+  {
+   "id": "cta",
+   "say": "Send this to whoever does the banking at your work. For a free security check, call Akaal Technology.",
+   "start": 31.569,
+   "end": 37.173
+  }
+ ]
+}
