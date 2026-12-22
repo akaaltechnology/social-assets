@@ -1,0 +1,6 @@
+{"marketplace-seller-launch":{"theme":"dark","pillar":"ai","tag":"FREE AI TOOL","kicker":"Selling on Marketplace?","headline":"Let AI handle <span>the lowballers and scammers</span>","cta":"Want a tool like this? Call us",
+"visual":{"type":"notifs","items":[
+{"app":"Buyer: \"Would you take $40?\"","time":"Lowball","icon":"people","color":"#1783C6","title":"\"Thanks! I could do $65.\"","text":"Ready to paste. Your lowest price stays private"},
+{"app":"Buyer: \"I'll send you a code\"","time":"Scam","icon":"shield","color":"#D93025","title":"Scam sign. Don't reply.","text":"Asking for a code is a known trick"},
+{"app":"Buyer: \"Can I come Saturday at 10?\"","time":"Pickup","icon":"pin","color":"#905A99","title":"\"See you Saturday at 10 am.\"","text":"Checked against your free times"}]},
+"points":[{"icon":"search","title":"Fair price","text":"Based on what it really sold for"},{"icon":"shield","title":"Spots scams","text":"Fake e-Transfers, codes, overpaying"},{"icon":"star","title":"Free for all","text":"Open source, for Claude users"}]}}

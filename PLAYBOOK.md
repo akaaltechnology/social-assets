@@ -75,3 +75,4 @@ Hooks that work: quote the scam on screen; big hack, small-business lesson; POV 
 - 2026-12-19 and 2026-12-20: delivery text scam and Google profile check posts saved as drafts (Facebook, Instagram, LinkedIn, plus Stories).
 - 2026-12-21: holiday closing checklist post (dark theme) scheduled 6:00 am Pacific on Facebook, Instagram, LinkedIn plus 2 Stories; 2-step verification Reel v2 (real incidents) scheduled 6:00 pm on Instagram, Facebook, YouTube Shorts.
 - 2026-12-22: Nestlé breach carousel (7 slides) scheduled 7:00 am Pacific on Instagram, Facebook, LinkedIn plus 2 Stories, with alt text on every slide. Tech news carousel and Reel built (posts/2026-12-22) but not scheduled.
+- 2026-12-26: Marketplace Seller launch (free Claude skill, repo akaaltechnology/marketplace-seller): Facebook, Instagram, LinkedIn plus 2 Stories saved as drafts for 7:30 am Pacific. Launch kit in posts/2026-12-26/share-kit.md.
