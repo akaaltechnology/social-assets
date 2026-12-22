@@ -40,6 +40,12 @@ background:radial-gradient(700px 600px at 960px 100px,rgba(6,172,209,.30),transp
 .badge{position:absolute;right:-14px;top:-22px;background:#D93025;color:#fff;font-weight:bold;font-size:22px;letter-spacing:1px;padding:8px 16px;border-radius:12px;transform:rotate(4deg)}
 .chart{width:820px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1);border-radius:28px;padding:20px 26px}
 .chart .cl{font-size:22px;color:#8FA0BA;margin-bottom:6px}
+/* checklist */
+.check h1{position:absolute;left:72px;right:72px;top:170px;font-size:74px;line-height:1.06;color:#fff;letter-spacing:-1px}
+.check .ck{position:absolute;left:72px;right:72px;top:var(--ctop);display:flex;flex-direction:column;gap:18px}
+.check .ci{display:flex;gap:22px;align-items:flex-start;background:#fff;color:#13294B;border-radius:22px;padding:24px 28px}
+.check .ci i{flex:none;width:52px;height:52px;border-radius:50%;background:#188038;color:#fff;font-style:normal;font-size:32px;display:flex;align-items:center;justify-content:center}
+.check .ci b{display:block;font-size:32px}.check .ci span{font-size:26px;color:#3D4654}
 /* cta */
 .cta h1{position:absolute;left:72px;right:72px;top:250px;font-size:90px;line-height:1.05;color:#fff}
 .cta .sub{position:absolute;left:72px;right:72px;top:520px;font-size:36px;line-height:1.4}
@@ -52,7 +58,7 @@ background:radial-gradient(700px 600px at 960px 100px,rgba(6,172,209,.30),transp
 <div id="main"></div>
 <div class="foot"><span>akaaltechnology.com · +1 833 356 0911</span><span class="swipe" id="sw"></span></div>
 <script>
-const I={shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',wall:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',card:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 16a3.5 3.5 0 0 1 7 0M15 10h3M15 13h3"/>'};
+const I={alert:'<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/>',coin:'<circle cx="12" cy="12" r="8.5"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v1.5M12 16v1.5"/>',shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',wall:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',card:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 16a3.5 3.5 0 0 1 7 0M15 10h3M15 13h3"/>'};
 const svg=(n,c)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
 const S=window.SLIDE,N=window.TOTAL;
 document.getElementById('pg').textContent=S.i+' / '+N;
@@ -70,6 +76,9 @@ else if(S.kind==='news'){document.body.classList.add('news');
   const w=document.getElementById('what').getBoundingClientRect(), mn=document.querySelector('.mean').getBoundingClientRect();
   const d=document.createElement('div');d.className='vis';d.innerHTML=html;m.appendChild(d);
   document.body.style.setProperty('--vtop',(w.bottom+20)+'px');document.body.style.setProperty('--vbot',(1350-mn.top+20)+'px');}}
+else if(S.kind==='check'){document.body.classList.add('check');
+ m.innerHTML=`<h1 id="kh">${S.title}</h1><div class="ck">${S.items.map(x=>`<div class="ci"><i>✓</i><div><b>${x[0]}</b><span>${x[1]}</span></div></div>`).join('')}</div>`;
+ document.body.style.setProperty('--ctop',(document.getElementById('kh').getBoundingClientRect().bottom+40)+'px');}
 else {document.body.classList.add('cta');
  m.innerHTML=`<h1>${S.title}</h1><div class="sub">${S.sub}</div><div class="btn">${S.button} →</div><div class="ph">+1 833 356 0911</div><div class="web">akaaltechnology.com</div><div class="follow">${S.follow}</div>`;}
 </script></body></html>

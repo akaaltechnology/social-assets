@@ -1,0 +1,143 @@
+[
+ {
+  "kind": "cover",
+  "kicker": "CYBER ALERT \u00b7 DEC 2026",
+  "title": "<span class='grad'>Nestl\u00e9</span> just got hacked. Here's what it means for you",
+  "date": "Confirmed by Nestl\u00e9, Dec 10, 2026",
+  "colors": [
+   "#D93025",
+   "#905A99",
+   "#D71671",
+   "#1783C6",
+   "#188038"
+  ],
+  "items": [
+   "What happened",
+   "What hackers say they took",
+   "The $80 million ransom",
+   "The scams that come next",
+   "5 ways to protect your business"
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 1,
+  "color": "#D93025",
+  "tag": "WHAT HAPPENED",
+  "date": "Confirmed Dec 10",
+  "icon": "alert",
+  "title": "Hackers got into <span class='grad'>Nestl\u00e9's systems</span>",
+  "what": "Nestl\u00e9 confirmed unauthorized access to company data, including employee details and some consumer and partner data. It says operations are running normally and it is notifying affected people.",
+  "mean": "If it can happen to the maker of KitKat and Nescaf\u00e9, it can happen to any business, and smaller ones often have fewer defences.",
+  "source": "Nestl\u00e9 statement via BleepingComputer and SecurityWeek, Dec 10, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "Leak site",
+   "time": "Dec 6",
+   "icon": "alert",
+   "color": "#D93025",
+   "title": "New victim listed: Nestl\u00e9",
+   "text": "Group claims 51 GB \u00b7 360,000 files",
+   "badge": "BREACH"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 2,
+  "color": "#905A99",
+  "tag": "THE DATA",
+  "date": "Claimed Dec 6\u20137",
+  "icon": "user",
+  "title": "Two groups claim <span class='grad'>987,400 records</span>",
+  "what": "One group claims directory records with names, work emails, job titles and departments. Others claim employee files, ID photos and partner contact emails. Nestl\u00e9 hasn't confirmed what was taken.",
+  "mean": "A list of names, roles and work emails is all scammers need to write convincing fake emails.",
+  "source": "BleepingComputer and Malwarebytes, Dec 10, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "Stolen directory (claimed)",
+   "time": "",
+   "icon": "user",
+   "color": "#905A99",
+   "title": "Name \u00b7 Work email \u00b7 Job title",
+   "text": "Department \u00b7 Manager \u00b7 Partner contacts",
+   "badge": "EXPOSED"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 3,
+  "color": "#D71671",
+  "tag": "RANSOM",
+  "date": "Demanded Dec 6",
+  "icon": "coin",
+  "title": "Hackers demand <span class='grad'>$80 million</span>",
+  "what": "The group Emperador listed Nestl\u00e9 on its leak site and asked for $80 million in cryptocurrency. Nestl\u00e9 hasn't mentioned a ransom.",
+  "mean": "Small businesses face the same attacks. Even a few days without email or files can cost more than the fix.",
+  "source": "BleepingComputer and FOX Business, Dec 10, 2026",
+  "visual": {
+   "type": "notif",
+   "app": "Ransom note",
+   "time": "",
+   "icon": "coin",
+   "color": "#D71671",
+   "title": "Pay $80,000,000 to delete the data",
+   "text": "Bitcoin or Monero only \u00b7 deadline set",
+   "badge": "EXTORTION"
+  }
+ },
+ {
+  "kind": "news",
+  "n": 4,
+  "color": "#1783C6",
+  "tag": "WHAT COMES NEXT",
+  "date": "Watch out now",
+  "icon": "mail",
+  "title": "Expect <span class='grad'>fake Nestl\u00e9 emails</span>, texts and calls",
+  "what": "After a breach, scammers send fake notices: \"verify your account\", \"update payment details\", \"claim your compensation\". They look real because they use the stolen details.",
+  "mean": "Never click links in a breach notice. Go to the company's official website yourself, or call a number you already know.",
+  "source": "Malwarebytes advice, Dec 2026",
+  "visual": {
+   "type": "notif",
+   "app": "Mail",
+   "time": "8:02 AM",
+   "icon": "mail",
+   "color": "#1783C6",
+   "title": "Nestl\u00e9 Security: confirm your login now",
+   "text": "Your account was affected. Click here within 24 hours.",
+   "badge": "FAKE"
+  }
+ },
+ {
+  "kind": "check",
+  "title": "5 ways to protect <span class='grad'>your business</span> this week",
+  "items": [
+   [
+    "Turn on 2-step verification",
+    "On email, banking and Microsoft or Google accounts"
+   ],
+   [
+    "Use a different password everywhere",
+    "A password manager makes it easy"
+   ],
+   [
+    "Confirm payment changes by phone",
+    "On a number you already know, never one in the email"
+   ],
+   [
+    "Train your team in 15 minutes",
+    "Show them one real scam email a month"
+   ],
+   [
+    "Back up and test it",
+    "Make sure you can restore your files"
+   ]
+  ]
+ },
+ {
+  "kind": "cta",
+  "title": "Is your business an <span class='grad'>easy target?</span>",
+  "sub": "We'll check your email security, passwords and backups for free, and tell you in plain English what to fix.",
+  "button": "Book a free security check",
+  "follow": "Save this post and share it with your team."
+ }
+]

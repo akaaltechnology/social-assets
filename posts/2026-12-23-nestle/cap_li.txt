@@ -1,0 +1,14 @@
+Nestlé confirmed on December 10 that hackers got into employee data, along with some consumer and partner data. Two groups claim close to a million directory records. One wants $80 million.
+
+You'll probably never face an $80 million demand. I see the same playbook hit small offices every week, though, and the damage usually comes after the breach: emails that use real names, real job titles and real partner details to ask for a "quick login" or a "new bank account for invoices". They work because they look like they came from someone you know.
+
+Five things worth doing this week:
+1. Turn on 2-step verification for email, banking and your Microsoft or Google account.
+2. Use a different password for every account.
+3. Confirm any payment change by phone, on a number you already have.
+4. Show your team one real scam email a month.
+5. Back up your files, then check you can restore them.
+
+The full breakdown's in the slides. Want us to look at your setup? Call +1 833 356 0911 or message us here. The check is free.
+
+#CyberSecurity #SmallBusiness #DataBreach #ITSupport
