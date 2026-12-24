@@ -46,6 +46,21 @@ background:radial-gradient(700px 600px at 960px 100px,rgba(6,172,209,.30),transp
 .check .ci{display:flex;gap:22px;align-items:flex-start;background:#fff;color:#13294B;border-radius:22px;padding:24px 28px}
 .check .ci i{flex:none;width:52px;height:52px;border-radius:50%;background:#188038;color:#fff;font-style:normal;font-size:32px;display:flex;align-items:center;justify-content:center}
 .check .ci b{display:block;font-size:32px}.check .ci span{font-size:26px;color:#3D4654}
+/* real-or-scam quiz: each slide answers the last message and shows the next one */
+.quiz .ans{position:absolute;left:72px;right:72px;top:160px;background:#fff;color:#13294B;border-radius:26px;padding:28px 32px}
+.quiz .st{display:inline-block;color:#fff;font-size:44px;font-weight:bold;letter-spacing:2px;padding:10px 26px;border-radius:14px}
+.quiz .an{font-size:28px;font-weight:bold;color:#3D4654;margin-left:18px}
+.quiz .why{font-size:34px;line-height:1.32;margin-top:18px;font-weight:bold}
+.quiz h1{position:absolute;left:72px;right:72px;top:210px;font-size:92px;line-height:1.02;color:#fff;letter-spacing:-2px}
+.quiz .k{position:absolute;left:72px;font-size:30px;font-weight:bold;letter-spacing:4px;color:#6FD3EA}
+.quiz .mc{position:absolute;left:72px;right:72px;background:#fff;color:#202124;border-radius:30px;padding:34px 38px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.quiz .mh{display:flex;justify-content:space-between;font-size:28px;color:#5F6368}
+.quiz .mb{font-size:40px;line-height:1.32;margin-top:14px;font-weight:bold}
+.quiz .mn{font-size:30px;margin-top:20px;padding-top:18px;border-top:2px solid #E8EAED;color:#5F6368}
+.quiz .bts{position:absolute;left:72px;right:72px;bottom:130px;display:flex;gap:24px}
+.quiz .bts div{flex:1;text-align:center;font-size:44px;font-weight:bold;color:#fff;padding:26px 0;border-radius:24px}
+.quiz .score{position:absolute;left:72px;right:72px;bottom:150px}
+.quiz .score h2{font-size:64px;color:#fff;margin-bottom:22px}.quiz .score div{font-size:36px;color:#fff;background:rgba(255,255,255,.09);border-radius:20px;padding:22px 28px;margin-top:14px;line-height:1.3}
 /* cta */
 .cta h1{position:absolute;left:72px;right:72px;top:250px;font-size:90px;line-height:1.05;color:#fff}
 .cta .sub{position:absolute;left:72px;right:72px;top:520px;font-size:36px;line-height:1.4}
@@ -76,6 +91,12 @@ else if(S.kind==='news'){document.body.classList.add('news');
   const w=document.getElementById('what').getBoundingClientRect(), mn=document.querySelector('.mean').getBoundingClientRect();
   const d=document.createElement('div');d.className='vis';d.innerHTML=html;m.appendChild(d);
   document.body.style.setProperty('--vtop',(w.bottom+20)+'px');document.body.style.setProperty('--vbot',(1350-mn.top+20)+'px');}}
+else if(S.kind==='quiz'){document.body.classList.add('quiz');let h='',a=S.answer,q=S.msg;
+ if(S.title)h+=`<div class="k" style="top:160px">${S.kicker}</div><h1 id="top">${S.title}</h1>`;
+ if(a)h+=`<div class="ans" id="top"><span class="st" style="background:${a.color}">${a.word}</span><span class="an">Message ${a.n}</span><div class="why">${a.why}</div></div>`;
+ if(q)h+=`<div class="k" id="mk">MESSAGE ${q.n}</div><div class="mc" id="mc"><div class="mh"><span>${q.app}</span><span>${q.time}</span></div><div class="mb">${q.text}</div>${q.note?`<div class="mn">${q.note}</div>`:''}</div><div class="bts"><div style="background:#188038">Real?</div><div style="background:#D93025">Scam?</div></div>`;
+ if(S.score)h+=`<div class="score"><h2>${S.score.title}</h2>${S.score.rows.map(r=>`<div>${r}</div>`).join('')}</div>`;
+ m.innerHTML=h;if(q){const t=document.getElementById('top').getBoundingClientRect().bottom,c=document.getElementById('mc'),bt=document.querySelector('.bts').getBoundingClientRect().top,y=t+50+Math.max(0,(bt-t-50-90-c.offsetHeight)/2);document.getElementById('mk').style.top=y+'px';c.style.top=(y+52)+'px';}}
 else if(S.kind==='check'){document.body.classList.add('check');
  m.innerHTML=`<h1 id="kh">${S.title}</h1><div class="ck">${S.items.map(x=>`<div class="ci"><i>✓</i><div><b>${x[0]}</b><span>${x[1]}</span></div></div>`).join('')}</div>`;
  document.body.style.setProperty('--ctop',(document.getElementById('kh').getBoundingClientRect().bottom+40)+'px');}

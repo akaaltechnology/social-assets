@@ -1,0 +1,35 @@
+{
+ "story": {
+  "pillar": "cyber",
+  "theme": "dark",
+  "tag": "REAL OR SCAM?",
+  "kicker": "It's 11:47 pm",
+  "headline": "Real code. <span>Real problem?</span>",
+  "visual": {
+   "type": "message",
+   "app": "Text message",
+   "time": "11:47 PM",
+   "text": "482913 is your Microsoft account verification code.",
+   "note": "You didn't sign in to anything."
+  },
+  "points": [
+   {
+    "title": "Don't share it",
+    "text": "Never read a code to a caller",
+    "icon": "shield",
+    "red": true
+   },
+   {
+    "title": "New password",
+    "text": "Change it right away",
+    "icon": "cloud"
+   },
+   {
+    "title": "4 more tests",
+    "text": "Swipe today's post on our page",
+    "icon": "search"
+   }
+  ],
+  "cta": "Book a free security check"
+ }
+}
